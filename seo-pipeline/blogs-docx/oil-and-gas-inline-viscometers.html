@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inline Viscometers for Oil and Gas: Asphalt, Drilling, and Fuel Viscosity Control</title>
+<meta name="description" content="Global asphalt production exceeds 280 million tonnes annually. Inline viscosity measurement in oil and gas — from bitumen to drilling fluids to heavy fuel oil — reduces off-spec product and protects equipment. IntelliVISCO PM Series handles up to 400°C and 40 MPa.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue-900: #0A2540;
+  --blue-700: #0D4F8B;
+  --blue-500: #1A73E8;
+  --teal-600: #00838F;
+  --slate-700: #425466;
+  --slate-500: #64748B;
+  --slate-300: #CBD5E1;
+  --slate-100: #F1F5F9;
+  --slate-50: #F8FAFC;
+  --white: #FFFFFF;
+  --green-500: #0F9D58;
+  --amber-600: #E37400;
+  --shadow-sm: 0 1px 2px rgba(10,37,64,0.06);
+  --shadow-md: 0 4px 12px rgba(10,37,64,0.08);
+  --shadow-lg: 0 12px 32px rgba(10,37,64,0.1), 0 4px 8px rgba(10,37,64,0.06);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--slate-700);
+  background: var(--white);
+  line-height: 1.7;
+  font-size: 17px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Layout */
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--blue-900) 0%, #0D3B66 50%, #0A4C6B 100%);
+  color: var(--white);
+  padding: 72px 0 56px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(255,255,255,0.06) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero .container { position: relative; z-index: 1; }
+.hero .category {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 4px 14px;
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  color: var(--white);
+}
+.hero .meta {
+  font-size: 14px;
+  color: rgba(255,255,255,0.65);
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.hero .meta span { display: flex; align-items: center; gap: 6px; }
+
+/* Content sections */
+.content { padding: 48px 0 64px; }
+.content h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--blue-900);
+  margin: 48px 0 16px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+.content h2:first-child { margin-top: 0; }
+.content h3 {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--blue-700);
+  margin: 32px 0 12px;
+  line-height: 1.4;
+}
+.content p {
+  margin-bottom: 18px;
+  color: var(--slate-700);
+}
+.content strong { color: var(--blue-900); font-weight: 600; }
+.content ul, .content ol {
+  margin: 0 0 20px 0;
+  padding-left: 24px;
+}
+.content li {
+  margin-bottom: 8px;
+  padding-left: 4px;
+}
+.content li::marker { color: var(--blue-500); }
+
+/* Key Takeaways Box */
+.takeaways {
+  background: linear-gradient(135deg, #EBF3FA 0%, #F0F6FC 100%);
+  border-left: 4px solid var(--blue-500);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 24px 28px;
+  margin: 32px 0 40px;
+}
+.takeaways-title {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--blue-700);
+  margin-bottom: 14px;
+}
+.takeaways ul { margin: 0; padding-left: 20px; }
+.takeaways li {
+  font-size: 16px;
+  font-weight: 450;
+  color: var(--blue-900);
+  margin-bottom: 10px;
+  line-height: 1.55;
+}
+.takeaways li:last-child { margin-bottom: 0; }
+
+/* Citation Capsule */
+.citation {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  margin: 24px 0;
+  font-size: 15px;
+  color: var(--slate-700);
+  line-height: 1.6;
+  position: relative;
+}
+.citation::before {
+  content: '📋';
+  position: absolute;
+  top: -12px;
+  left: 16px;
+  font-size: 18px;
+  background: var(--white);
+  padding: 0 6px;
+}
+.citation strong { color: var(--blue-700); }
+
+/* FAQ */
+.faq { margin: 48px 0 32px; }
+.faq h2 { border-top: 1px solid var(--slate-300); padding-top: 48px; }
+.faq-item {
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.faq-q {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--blue-900);
+  padding: 16px 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--white);
+  transition: background 0.15s;
+}
+.faq-q:hover { background: var(--slate-50); }
+.faq-q::after {
+  content: '+';
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--blue-500);
+  transition: transform 0.2s;
+}
+.faq-a {
+  padding: 0 20px 18px;
+  font-size: 15px;
+  color: var(--slate-700);
+  line-height: 1.65;
+  display: none;
+}
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-q::after { content: '−'; }
+.faq-item.open .faq-q { background: var(--slate-50); }
+
+/* Conclusion */
+.conclusion {
+  background: var(--blue-900);
+  color: rgba(255,255,255,0.9);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px;
+  margin: 48px 0 32px;
+}
+.conclusion h3 {
+  color: var(--white);
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+.conclusion p { color: rgba(255,255,255,0.85); margin-bottom: 14px; }
+.conclusion ul { padding-left: 20px; margin: 0; }
+.conclusion li { color: rgba(255,255,255,0.85); margin-bottom: 10px; }
+.conclusion li::marker { color: rgba(255,255,255,0.4); }
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--slate-300);
+  padding: 32px 0 48px;
+  font-size: 14px;
+  color: var(--slate-500);
+  text-align: center;
+}
+
+/* Separator */
+hr {
+  border: none;
+  border-top: 1px solid var(--slate-300);
+  margin: 40px 0;
+}
+
+/* Equation styling */
+.equation {
+  background: var(--slate-50);
+  border-radius: var(--radius-sm);
+  padding: 16px 24px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 15px;
+  color: var(--blue-900);
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .hero { padding: 48px 0 36px; }
+  .hero h1 { font-size: 26px; }
+  .content h2 { font-size: 21px; }
+  .container { padding: 0 18px; }
+  .takeaways { padding: 18px 20px; }
+  .conclusion { padding: 24px 24px; }
+}
+
+.internal-link-note {
+  background: linear-gradient(135deg, #EEF2FF 0%, #F0F4FF 100%);
+  border: 1px solid #C7D2FE;
+  border-left: 3px solid #6366F1;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 12px 16px;
+  margin: 20px 0;
+  font-size: 14px;
+  color: #4338CA;
+}
+.il-label {
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6366F1;
+}
+.source-ref {
+  font-size: 13px;
+  color: var(--slate-500);
+  padding: 4px 0;
+  border-bottom: 1px dotted var(--slate-200);
+}
+.source-ref:last-child { border-bottom: none; }
+.citation p { margin-bottom: 0; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <div class="category">Oil and Gas</div>
+    <h1>Inline Viscometers for Oil and Gas: Asphalt, Drilling, and Fuel Viscosity Control</h1>
+    <div class="meta">
+      <span>IntelliStone Application Engineering</span>
+      <span>May 29, 2026</span>
+    </div>
+  </div>
+</header>
+
+<article class="content">
+<div class="container">
+
+<div class="citation">From the bitumen plant to the drilling rig to the refinery fuel line, viscosity is the parameter that determines whether the product flows, mixes, atomizes, or sets correctly. Europe alone produces 280 million tonnes of asphalt annually — and every tonne must meet EN 13108 viscosity specifications to perform on the road (EAPA, *Asphalt in Figures 2023*, retrieved 2026-06-23). Inline viscometry has become the standard approach for processes where the cost of an off-spec batch exceeds the cost of a sensor by orders of magnitude.</div>
+<div class="takeaways"><div class="takeaways-title">Key Takeaways</div><ul>
+<li>The IntelliVISCO PM Series measures viscosity from 0 to 10⁹ cP with ±0.5% accuracy, covering light crude through heavy bitumen in a single sensor platform with a selectable sub-range.</li>
+<li>Tiered temperature and pressure options — standard 150°C/2.5 MPa, high 400°C/6.4 MPa, extreme 400°C+/40 MPa on PMX — eliminate the need to overspend on a single extreme-duty sensor when conditions don't require it.</li>
+<li>ATEX/IECEx Ex ia (all models) and Ex d (PMX) certifications enable direct installation in oilfield and refinery hazardous areas without purge systems.</li>
+</ul></div>
+<div class="internal-link-note"><span class="il-label">📎 Related:</span> torsional vibration principle for oil and gas</div>
+<h2>How Does an Inline Viscometer Improve Asphalt and Bitumen Quality?</h2>
+<p>Asphalt and bitumen are temperature-sensitive non-Newtonian fluids — their viscosity changes by an order of magnitude over a 50°C temperature range. In a bitumen plant, the product must meet a viscosity specification at a reference temperature (typically 135°C for paving grade, 60°C for penetration grade). If the viscosity is off, the mix design fails, and the pavement performance suffers.</p>
+<p>Installing an IntelliVISCO PM6 in the production line provides continuous viscosity data with temperature compensation. The sensor's integrated Pt1000 measures temperature simultaneously, and the onboard processor outputs temperature-corrected viscosity at the reference temperature — so operators see the viscosity as if the product were at 135°C, regardless of actual process temperature. The PM6 with head-integrated display enables local reading at the process line, while the 4–20 mA and Modbus outputs feed the control room.</p>
+<h2>Which Models Handle Extreme Temperature and Pressure in Oil and Gas?</h2>
+<p>One sensor does not fit all oilfield conditions. The IntelliVISCO PM Series offers tiered ratings so you pay for the capability you need:</p>
+<p>- <strong>Standard</strong> (PM3, PM6, PMX, XTD): -50 to 150°C, up to 2.5 MPa — suitable for most downstream refining, fuel blending, and ambient-temperature pipelines - <strong>High option</strong> (all models): -50 to 400°C, up to 6.4 MPa — covers heavy oil processing, hot bitumen, and most drilling fluid applications - <strong>Extreme</strong> (PMX only): -50 to 400°C+, up to 40 MPa — designed for HPHT wells, deep-water drilling, and superheated heavy oil</p>
+<p>For drilling fluids specifically, the high option on PM3 or PM6 covers the temperature and pressure of most onshore and shallow offshore wells. The PMX extreme option is for HPHT wells where bottomhole conditions exceed 150°C and 70 MPa — conditions where conventional instrumentation fails.</p>
+<div class="internal-link-note"><span class="il-label">📎 Related:</span> drilling fluid rheology and viscosity</div>
+<h2>Why Is Inline Viscosity Control Critical for Heavy Fuel Oil Combustion?</h2>
+<p>Heavy fuel oil (HFO) must be heated to achieve the correct injection viscosity for the burner — typically 10-15 cSt for medium-speed marine engines and 15-20 cSt for industrial boilers. Under-heating produces large droplets that don't burn completely, creating soot, slag, and excess emissions. Over-heating wastes energy and can cause fuel cracking.</p>
+<p>An IntelliVISCO PM3 installed in the fuel line before the burner provides real-time viscosity data that enables automatic temperature adjustment. The sensor's sub-second response catches viscosity transients from fuel blending or batch changes. The 4–20 mA output connects directly to the burner management system, maintaining target viscosity regardless of fuel variability. For marine applications, classification society certification (ABS, DNV, Lloyd's Register) is available on PM6 and PMX models.</p>
+<h2>Comparison of IntelliVISCO PM Series Models for Oil and Gas</h2>
+<table><thead><tr>
+<th>Feature</th>
+<th>PM3 (Mini)</th>
+<th>PM6 (Standard)</th>
+<th>PMX (Custom)</th>
+<th>XTD (Extruder)</th>
+</tr></thead><tbody>
+<tr>
+<td>Viscosity</td>
+<td>0–10⁹ cP</td>
+<td>0–10⁹ cP</td>
+<td>0–10⁹ cP</td>
+<td>0–10⁸ cP</td>
+</tr>
+<tr>
+<td>Temp Std</td>
+<td>-50 to 150°C</td>
+<td>Same</td>
+<td>Same</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Temp High</td>
+<td>-50 to 400°C</td>
+<td>Same</td>
+<td>Same</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Temp Extreme</td>
+<td>—</td>
+<td>—</td>
+<td>-50 to 400°C+</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Pressure Std</td>
+<td>2.5 MPa</td>
+<td>Same</td>
+<td>Same</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Pressure High</td>
+<td>6.4 MPa</td>
+<td>Same</td>
+<td>Same</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Pressure Extreme</td>
+<td>—</td>
+<td>—</td>
+<td>40 MPa</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Display</td>
+<td>Head-integrated</td>
+<td>Head-integrated or external</td>
+<td>Custom</td>
+<td>Extruder-mount</td>
+</tr>
+<tr>
+<td>Hazardous Area</td>
+<td>Ex ia</td>
+<td>Ex ia</td>
+<td>Ex ia + Ex d</td>
+<td>Ex ia</td>
+</tr>
+<tr>
+<td>IP Rating</td>
+<td>IP68</td>
+<td>IP68</td>
+<td>IP68</td>
+<td>IP67</td>
+</tr>
+<tr>
+<td>Offshore/Marine</td>
+<td>On request</td>
+<td>Classification society</td>
+<td>Classification society</td>
+<td>On request</td>
+</tr>
+</tbody></table>
+<div class="internal-link-note"><span class="il-label">📎 Related:</span> multiphase and non-Newtonian fluid measurement</div>
+<div class="container"><div class="faq"><h2>Frequently Asked Questions</h2>
+<div class="faq-item open"><div class="faq-q">Can I use the same viscometer for both light crude and heavy bitumen?</div><div class="faq-a">Yes — if the viscosity range is configured appropriately at order. The PM Series covers 0 to 10⁹ cP with a selectable sub-range. For applications spanning both light and heavy products, a broad-range configuration is available. For the highest accuracy at both extremes, dual sensors (one optimized for low range, one for high) provide the best performance.</div></div>
+<div class="faq-item"><div class="faq-q">What certifications are required for offshore oil and gas installations?</div><div class="faq-a">The PM6 and PMX can be supplied with classification society type approval from ABS, DNV, Lloyd's Register, BV, or ClassNK. These certifications address marine-specific requirements: vibration, inclination, salt spray, and EMC. ATEX/IECEx Ex ia (all models) and Ex d (PMX) cover hazardous area requirements. Confirm the specific certification package with IntelliStone applications engineering for your installation.</div></div>
+<div class="faq-item"><div class="faq-q">How do I clean the viscometer between different crude oil products?</div><div class="faq-a">The wetted parts are stainless steel 316L or specified alloy, with a polished surface that minimizes residue adhesion. For product changeovers, a solvent or hot oil flush through the process line is typically sufficient. Sanitary connections are available for applications requiring disassembly for cleaning. The sensor design has no dead volume or crevices where heavy fractions can accumulate.</div></div>
+<div class="faq-item"><div class="faq-q">Can the viscometer measure oil-in-water emulsions and produced water?</div><div class="faq-a">Yes. The torsional vibration technique measures bulk fluid viscosity and works with emulsions, suspensions, and multiphase fluids. For produced water with entrained oil, the viscosity reading reflects the combined fluid. Ensure the fluid is well-mixed at the measurement point — the sensor measures what passes over the probe, not the separated phases.</div></div>
+</div></div>
+<p>From the asphalt plant to the offshore platform, viscosity data is most valuable when it's continuous, not intermittent. The IntelliVISCO PM Series provides the accuracy, durability, and certification coverage to serve as the primary viscosity measurement across the oil and gas value chain. Visit <a href="https://intellistone-sci.com">intellistone-sci.com</a> to select a model and request a quotation for your specific application.</p>
+<div class="source-ref">EAPA, *Asphalt in Figures 2023*, retrieved 2026-06-23, https://eapa.org/asphalt-in-figures/</div>
+<div class="source-ref">IntelliStone Scientific, *IntelliVISCO PM Series Product Specifications*, 2025, retrieved 2026-06-23, https://intellistone-sci.com</div>
+
+</div>
+</article>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2026 IntelliStone Scientific (Hong Kong) Limited. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => q.parentElement.classList.toggle('open'));
+});
+</script>
+
+</body>
+</html>

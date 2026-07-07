@@ -1,0 +1,55 @@
+{
+  "product_line": "IntelliVISCO PM Series Inline Viscometers",
+  "manufacturer": "IntelliStone Scientific Co., Ltd.",
+  "measurement_principle": "Torsional vibration technology",
+  "models": {
+    "PM3": "Mini type, space-saving, head-integrated display",
+    "PM6": "Standard type, head-integrated or external display",
+    "PMX": "Custom type, supports extreme temperature/pressure and head customization",
+    "XTD": "Extruder type, for specific extrusion applications"
+  },
+  "viscosity": {
+    "range": "0 to 10^9 cP (selectable; XTD up to 10^8 cP)",
+    "accuracy": "±0.5% of measuring range",
+    "repeatability": "±0.3% of measuring range"
+  },
+  "temperature_TIERED": {
+    "standard": "-50°C to 150°C — available on PM3/PM6/PMX/XTD",
+    "high": "-50°C to 400°C — available on PM3/PM6/PMX/XTD",
+    "extreme": "-50°C to 400+°C — PMX ONLY",
+    "accuracy": "±0.2% of measuring range",
+    "WARNING": "NEVER state 400°C as the universal capability. Standard models are rated to 150°C. Always specify the tier and applicable model."
+  },
+  "pressure_TIERED": {
+    "standard": "up to 2.5 MPa (25 bar) — PM3/PM6/PMX/XTD",
+    "high_option": "up to 6.4 MPa (64 bar) — PM3/PM6/PMX/XTD",
+    "extreme_option": "up to 40 MPa (400 bar) — PMX ONLY",
+    "WARNING": "NEVER state 40 MPa as the universal capability. Standard rating is 2.5 MPa. 40 MPa is PMX extreme option only. Always specify the tier and applicable model."
+  },
+  "response_time": "less than one second",
+  "materials": {
+    "head": "SS 316L (EN 1.4435); other materials on request (PMX only)",
+    "wetted_parts": "SS 316L, 316Ti; Duplex 2507/2205; Alloy 718; Hastelloy C-22/C-276; others on request"
+  },
+  "certifications": {
+    "explosion_proof": "Intrinsic Safety (Ex ia) — PM3/PM6/PMX; Flameproof Enclosure (Ex d) — PMX only",
+    "standards": "ATEX / IECEx",
+    "classification_society": "Available for PM6/PMX (offshore/marine)",
+    "sanitary": "Available on all models"
+  },
+  "outputs": {
+    "analog": "2 x 4–20 mA (viscosity + temperature)",
+    "digital": "Modbus over RS485",
+    "cable": "up to 1,000 m",
+    "power": "24 V DC",
+    "ingress": "IP68 (PM3/PM6/PMX); IP67 (XTD)"
+  },
+  "process_connections": "Flanges (ASME/DIN/EN/JIS), Clamps (TC/ISO/DIN), Threads (NPT/NPS/DIN/BSP), Sanitary (DIN/ISO/IDF/RJT/SMS); non-standard on request",
+  "applications": "Oil & gas, petrochemical, chemical, polymers, food, pharmaceutical, paper, coatings, printing, adhesives, lubricants, ceramics, energy, battery, extrusion, automotive, semiconductor, construction",
+  "GLOBAL_RULES": [
+    "Only use specs from this file for product claims. Do not infer or extrapolate.",
+    "Temperature and pressure are TIERED — always state the tier and which models support it.",
+    "Never present an extreme/PMX-only capability as standard.",
+    "Do not invent figures (e.g. '300 bar') not present in this file."
+  ]
+}

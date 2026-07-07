@@ -1,0 +1,85 @@
+{
+  "brands": {
+    "Rheonics": {
+      "models": [],
+      "industries": [
+        "chemical processing",
+        "industrial automation",
+        "manufacturing",
+        "mining",
+        "oil and gas"
+      ],
+      "clients": []
+    }
+  },
+  "feature_words": [
+    {
+      "en": "density",
+      "zh": "密度",
+      "count": 49,
+      "brands": [
+        "Rheonics"
+      ]
+    },
+    {
+      "en": "viscosity",
+      "zh": "粘度",
+      "count": 23,
+      "brands": [
+        "Rheonics"
+      ]
+    },
+    {
+      "en": "newtonian",
+      "zh": "牛顿流体",
+      "count": 2,
+      "brands": [
+        "Rheonics"
+      ]
+    },
+    {
+      "en": "non-newtonian",
+      "zh": "非牛顿流体",
+      "count": 1,
+      "brands": [
+        "Rheonics"
+      ]
+    }
+  ],
+  "cooccurrence": {
+    "model_x_param": [],
+    "industry_x_principle": [],
+    "industry_x_model_x_case": [
+      {
+        "industry": "oil and gas",
+        "model": "Rheonics",
+        "case": "Integration of Rheonics SRV viscometer and SRD density meter with Precision Digital PD6830X Modbus scanner display in Ex areas to monitor viscosity, density, and temperature from up to 4 sensors in separate tanks",
+        "count": 1
+      },
+      {
+        "industry": "chemical processing",
+        "model": "Rheonics",
+        "case": "Integration of Rheonics SRV viscometer and SRD density meter with Precision Digital PD6830X Modbus scanner display in Ex areas to monitor viscosity, density, and temperature from up to 4 sensors in separate tanks",
+        "count": 1
+      },
+      {
+        "industry": "mining",
+        "model": "Rheonics",
+        "case": "Integration of Rheonics SRV viscometer and SRD density meter with Precision Digital PD6830X Modbus scanner display in Ex areas to monitor viscosity, density, and temperature from up to 4 sensors in separate tanks",
+        "count": 1
+      },
+      {
+        "industry": "industrial automation",
+        "model": "Rheonics",
+        "case": "Connecting process density meter and viscometer to leading PLC",
+        "count": 1
+      },
+      {
+        "industry": "manufacturing",
+        "model": "Rheonics",
+        "case": "Connecting process density meter and viscometer to leading PLC",
+        "count": 1
+      }
+    ]
+  }
+}

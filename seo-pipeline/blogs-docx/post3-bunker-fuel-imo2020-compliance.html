@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bunker Fuel Viscosity Compliance Under IMO 2020: Why Inline Viscometers Are Essential</title>
+<meta name="description" content="IMO 2020 reduced the global marine fuel sulfur cap from 3.50% to 0.50%, creating new viscosity challenges for VLSFO. IntelliVISCO PM6 inline viscometers enable continuous bunker fuel viscosity monitoring.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blue-900: #0A2540;
+  --blue-700: #0D4F8B;
+  --blue-500: #1A73E8;
+  --teal-600: #00838F;
+  --slate-700: #425466;
+  --slate-500: #64748B;
+  --slate-300: #CBD5E1;
+  --slate-100: #F1F5F9;
+  --slate-50: #F8FAFC;
+  --white: #FFFFFF;
+  --green-500: #0F9D58;
+  --amber-600: #E37400;
+  --red-500: #D93025;
+  --shadow-sm: 0 1px 2px rgba(10,37,64,0.06);
+  --shadow-md: 0 4px 12px rgba(10,37,64,0.08);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--slate-700);
+  background: var(--white);
+  line-height: 1.7;
+  font-size: 17px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+.container { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #0A4C6B 0%, #0A2540 100%);
+  color: var(--white);
+  padding: 72px 0 56px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  bottom: -40%;
+  right: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255,255,255,0.06) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero .container { position: relative; z-index: 1; }
+.hero .category {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 4px 14px;
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+.hero .meta {
+  font-size: 14px;
+  color: rgba(255,255,255,0.65);
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Content */
+.content { padding: 48px 0 64px; }
+.content h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--blue-900);
+  margin: 48px 0 16px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+.content h2:first-child { margin-top: 0; }
+.content h3 {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--blue-700);
+  margin: 32px 0 12px;
+  line-height: 1.4;
+}
+.content p { margin-bottom: 18px; }
+.content strong { color: var(--blue-900); font-weight: 600; }
+.content ul, .content ol { margin: 0 0 20px 0; padding-left: 24px; }
+.content li { margin-bottom: 8px; padding-left: 4px; }
+.content li::marker { color: var(--blue-500); }
+
+/* Key Takeaways */
+.takeaways {
+  background: linear-gradient(135deg, #EBF3FA 0%, #F0F6FC 100%);
+  border-left: 4px solid var(--blue-500);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 24px 28px;
+  margin: 32px 0 40px;
+}
+.takeaways-title {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--blue-700);
+  margin-bottom: 14px;
+}
+.takeaways ul { margin: 0; padding-left: 20px; }
+.takeaways li {
+  font-size: 16px;
+  font-weight: 450;
+  color: var(--blue-900);
+  margin-bottom: 10px;
+  line-height: 1.55;
+}
+.takeaways li:last-child { margin-bottom: 0; }
+
+/* Citation */
+.citation {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  margin: 24px 0;
+  font-size: 15px;
+  color: var(--slate-700);
+  line-height: 1.6;
+  position: relative;
+}
+.citation::before {
+  content: '📋';
+  position: absolute;
+  top: -12px;
+  left: 16px;
+  font-size: 18px;
+  background: var(--white);
+  padding: 0 6px;
+}
+.citation strong { color: var(--blue-700); }
+
+/* Warning box */
+.warning-box {
+  background: linear-gradient(135deg, #FFF3E0 0%, #FFF8F0 100%);
+  border: 1px solid #FFCC80;
+  border-left: 4px solid var(--amber-600);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 24px 28px;
+  margin: 28px 0;
+}
+.warning-box h4 {
+  color: #E65100;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.warning-box p, .warning-box ul { color: #BF360C; font-size: 15px; }
+.warning-box li { margin-bottom: 6px; }
+
+/* Data card */
+.data-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+.data-card {
+  background: var(--white);
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+.data-card .value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--blue-700);
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+.data-card .label {
+  font-size: 13px;
+  color: var(--slate-500);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+}
+
+/* FAQ */
+.faq { margin: 48px 0 32px; }
+.faq h2 { border-top: 1px solid var(--slate-300); padding-top: 48px; }
+.faq-item {
+  border: 1px solid var(--slate-300);
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.faq-q {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--blue-900);
+  padding: 16px 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--white);
+  transition: background 0.15s;
+}
+.faq-q:hover { background: var(--slate-50); }
+.faq-q::after {
+  content: '+';
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--blue-500);
+}
+.faq-a {
+  padding: 0 20px 18px;
+  font-size: 15px;
+  color: var(--slate-700);
+  line-height: 1.65;
+  display: none;
+}
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-q::after { content: '−'; }
+.faq-item.open .faq-q { background: var(--slate-50); }
+
+/* Conclusion */
+.conclusion {
+  background: var(--blue-900);
+  color: rgba(255,255,255,0.9);
+  border-radius: var(--radius-lg);
+  padding: 36px 40px;
+  margin: 48px 0 32px;
+}
+.conclusion h3 { color: var(--white); font-size: 20px; margin-bottom: 16px; }
+.conclusion p { color: rgba(255,255,255,0.85); margin-bottom: 14px; }
+.conclusion ul { padding-left: 20px; margin: 0; }
+.conclusion li { color: rgba(255,255,255,0.85); margin-bottom: 10px; }
+.conclusion li::marker { color: rgba(255,255,255,0.4); }
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--slate-300);
+  padding: 32px 0 48px;
+  font-size: 14px;
+  color: var(--slate-500);
+  text-align: center;
+}
+
+/* Comparison row */
+.compare-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 24px 0;
+}
+.compare-before {
+  background: #FFF5F5;
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+.compare-after {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+.compare-before h4, .compare-after h4 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 10px;
+}
+.compare-before h4 { color: #DC2626; }
+.compare-after h4 { color: #16A34A; }
+.compare-before p, .compare-after p { font-size: 14px; margin-bottom: 0; }
+.compare-before p { color: #991B1B; }
+.compare-after p { color: #166534; }
+
+@media (max-width: 640px) {
+  .hero { padding: 48px 0 36px; }
+  .hero h1 { font-size: 26px; }
+  .content h2 { font-size: 21px; }
+  .container { padding: 0 18px; }
+  .takeaways, .conclusion { padding: 18px 20px; }
+  .data-grid { grid-template-columns: 1fr 1fr; }
+  .compare-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <div class="category">Oil &amp; Gas · Downstream / Marine</div>
+    <h1>Bunker Fuel Viscosity Compliance Under IMO 2020: Why Inline Viscometers Are Essential for Marine Fuel Management</h1>
+    <div class="meta">
+      <span>IntelliStone Application Engineering</span>
+      <span>June 22, 2026</span>
+    </div>
+  </div>
+</header>
+
+<article class="content">
+<div class="container">
+
+<p>On January 1, 2020, the International Maritime Organization (IMO) enforced a reduction of the global marine fuel sulfur cap from 3.50% to 0.50% m/m under MARPOL Annex VI. The resulting shift to very low sulfur fuel oil (VLSFO) introduced viscosity variability, compatibility risks, and fuel stability challenges that did not exist with traditional high-sulfur fuel oil (HSFO). The <strong>IntelliVISCO PM6 inline viscometer</strong> provides continuous, real-time viscosity measurement of bunker fuel — from the fuel transfer line through to the engine injection system — enabling operators to maintain optimal combustion viscosity, prevent engine damage from off-spec fuel, and document regulatory compliance.</p>
+
+<div class="takeaways">
+  <div class="takeaways-title">Key Takeaways</div>
+  <ul>
+    <li>IMO 2020 reduced the global marine fuel sulfur limit from 3.50% to 0.50% m/m, driving widespread adoption of VLSFO blends with significantly wider viscosity variability than traditional HSFO.</li>
+    <li>VLSFO viscosity can range from 10 to 380 cSt at 50°C depending on blend composition, requiring active viscosity control at the engine inlet (typically 10–15 cSt for medium-speed engines).</li>
+    <li>The IntelliVISCO PM6 measures bunker fuel viscosity from 0 to 10⁹ cP with ±0.5% accuracy and sub-second response time, with ATEX/IECEx certification for engine room hazardous area installation.</li>
+    <li>Off-spec fuel viscosity can cause catastrophic engine damage — a single cylinder liner replacement can exceed USD 50,000, making continuous viscosity monitoring an essential investment.</li>
+  </ul>
+</div>
+
+<h2>What Did IMO 2020 Change for Marine Fuel Viscosity?</h2>
+
+<p>The IMO 2020 sulfur cap — formally, Regulation 14 of MARPOL Annex VI — reduced the permissible sulfur content in marine fuel oil from 3.50% m/m to 0.50% m/m globally, with a stricter 0.10% limit inside Emission Control Areas (ECAs) that had been in effect since 2015. The regulation was adopted in 2016 and entered force on January 1, 2020, affecting approximately 60,000 ocean-going vessels worldwide.</p>
+
+<div class="data-grid">
+  <div class="data-card">
+    <div class="value">3.50% → 0.50%</div>
+    <div class="label">Global Sulfur Cap Reduction</div>
+  </div>
+  <div class="data-card">
+    <div class="value">0.10%</div>
+    <div class="label">ECA Sulfur Limit</div>
+  </div>
+  <div class="data-card">
+    <div class="value">~60,000</div>
+    <div class="label">Vessels Affected</div>
+  </div>
+</div>
+
+<p>The immediate operational consequence was a near-complete shift from HSFO — a relatively homogeneous residual fuel with well-characterized viscosity behavior — to VLSFO, a class of blended fuels with widely variable composition. VLSFO is produced by blending residual and distillate streams in varying proportions, resulting in viscosity that can range from below 10 cSt to above 380 cSt at 50°C.</p>
+
+<p>Unlike HSFO, which was classified primarily by viscosity grade (RMG 380, RMK 500, etc.), VLSFO viscosity cannot be predicted from the fuel order specification alone. Two nominally identical VLSFO bunker deliveries — even from the same supplier — can exhibit significantly different viscosity-temperature behavior.</p>
+
+<div class="citation">
+<strong>The IMO 2020 global sulfur cap, enforced under MARPOL Annex VI Regulation 14</strong>, reduced the permissible marine fuel sulfur content from 3.50% to 0.50% m/m as of January 1, 2020. The resulting widespread adoption of VLSFO — blended from variable residual and distillate streams — introduced fuel viscosity variability ranging from 10 to over 380 cSt at 50°C, making continuous viscosity monitoring essential for engine protection and emissions compliance.
+</div>
+
+<h2>Why Does VLSFO Viscosity Management Matter for Engine Protection?</h2>
+
+<p>Marine diesel engines require fuel injection viscosity within a narrow window for proper atomization and combustion. Typical viscosity targets at the engine inlet are:</p>
+
+<ul>
+  <li><strong>Slow-speed two-stroke engines:</strong> 10–15 cSt</li>
+  <li><strong>Medium-speed four-stroke engines:</strong> 10–15 cSt</li>
+  <li><strong>High-speed engines:</strong> 2–5 cSt</li>
+</ul>
+
+<p>If viscosity is too high, atomization is poor — fuel droplets are too large, combustion is incomplete, and thermal loading on the cylinder liner, piston crown, and exhaust valve increases. Over time, this accelerates wear and increases fuel consumption. If viscosity is too low, the fuel pump may cavitate or fail to develop adequate injection pressure.</p>
+
+<p>The viscosity of residual fuel changes dramatically with temperature. A typical RMG 380 fuel requires heating to approximately 125–135°C to achieve the target 10–15 cSt injection viscosity. VLSFO blends, however, often have lower viscosity at ambient temperature and may require less heating — or in some cases, cooling — to stay in the injection window. The heating requirement for each VLSFO delivery cannot be determined from the bunker delivery note alone; it requires measurement.</p>
+
+<div class="citation">
+<strong>Marine diesel engine manufacturers specify fuel injection viscosity targets of 10–15 cSt</strong> for slow-speed and medium-speed engines, and 2–5 cSt for high-speed engines. VLSFO blends require active heating control to achieve these targets, but the required temperature varies by blend composition — inline viscosity measurement is the only reliable method for maintaining correct injection viscosity.
+</div>
+
+<h2>How Does the IntelliVISCO PM6 Provide Continuous Bunker Fuel Monitoring?</h2>
+
+<p>The IntelliVISCO PM6 is a process-grade inline viscometer designed for permanent installation in marine fuel systems. Unlike portable viscometers that provide only spot measurements, the PM6 delivers continuous viscosity data for the entire voyage.</p>
+
+<p>Key specifications for marine fuel applications:</p>
+
+<ul>
+  <li><strong>Viscosity range:</strong> 0 to 10⁹ cP (covers MGO distillate through RMK 700 residual fuel)</li>
+  <li><strong>Accuracy:</strong> ±0.5% of reading, maintained without onboard recalibration</li>
+  <li><strong>Response time:</strong> under one second — detects viscosity changes from fuel changeover within seconds</li>
+  <li><strong>Temperature measurement:</strong> integrated Pt1000 sensor with simultaneous output</li>
+  <li><strong>Pressure rating:</strong> standard 2.5 MPa, high option 6.4 MPa</li>
+  <li><strong>Temperature rating:</strong> standard 150°C, high option 400°C</li>
+  <li><strong>Certifications:</strong> ATEX/IECEx Ex ia and Ex d for engine room hazardous zones</li>
+  <li><strong>Enclosure:</strong> IP68 for protection against washdown and bilge water exposure</li>
+  <li><strong>Outputs:</strong> dual 4–20 mA + Modbus/RS485 for engine control and monitoring systems</li>
+  <li><strong>Wetted materials:</strong> 316L stainless steel standard; Hastelloy C-276 available for fuels with elevated acid number</li>
+</ul>
+
+<p>Typical installation points include the fuel transfer line, fuel oil purifier inlet, engine inlet after the final heater, and the fuel changeover manifold for ECA transitions.</p>
+
+<div class="citation">
+<strong>The IntelliVISCO PM6 measures marine fuel viscosity continuously from 0 to 10⁹ cP with ±0.5% accuracy.</strong> Carrying ATEX/IECEx Ex ia and Ex d certifications for hazardous area installation, with IP68 enclosure and standard 4–20 mA plus Modbus/RS485 outputs, the PM6 integrates with existing engine room ViscoTherm systems.
+</div>
+
+<h2>Bunker Fuel Receipt Verification: Documenting What You Actually Received</h2>
+
+<p>Fuel quality disputes are one of the most common commercial issues in marine operations. A vessel receives a bunker delivery note certifying viscosity at 380 cSt at 50°C, but the actual fuel in the tank may differ significantly — particularly with VLSFO, where blend variability has led to a documented increase in off-spec deliveries.</p>
+
+<div class="compare-row">
+  <div class="compare-before">
+    <h4>Traditional Approach</h4>
+    <p>Sample drawn during bunkering → sent to shore lab → ISO 8217 analysis in 2–5 days. Vessel already at sea. If off-spec: difficult choice between risking engine damage or costly debunkering.</p>
+  </div>
+  <div class="compare-after">
+    <h4>With PM6 Inline Monitoring</h4>
+    <p>Real-time viscosity data during bunker transfer. Immediate alert if viscosity deviates from order spec. Digital record supplements bunker delivery note. Reject non-conforming fuel before it enters ship's tanks.</p>
+  </div>
+</div>
+
+<div class="citation">
+<strong>Bunker fuel quality disputes are a persistent commercial issue in marine operations</strong>, with off-spec VLSFO deliveries documented since the IMO 2020 transition. Inline viscometry at the bunker manifold provides immediate viscosity verification during fuel transfer, enabling real-time rejection of non-conforming fuel.
+</div>
+
+<h2>ECA Fuel Changeover: Managing the Viscosity Transition</h2>
+
+<p>Vessels entering an Emission Control Area — the Baltic Sea, North Sea, North American ECA, or US Caribbean ECA — must switch from 0.50% sulfur fuel to 0.10% sulfur fuel, typically marine gas oil (MGO) or marine diesel oil (MDO). This fuel changeover creates a transient viscosity challenge: the engine transitions from heated residual fuel at 10–15 cSt to cool distillate fuel that may have a viscosity of 2–6 cSt.</p>
+
+<div class="warning-box">
+  <h4>⚠ Risks of Poor Changeover Management</h4>
+  <ul>
+    <li><strong>Too fast:</strong> fuel pump seizure from loss of lubrication, injection nozzle overheating, engine speed fluctuation</li>
+    <li><strong>Too slow:</strong> burning expensive low-sulfur fuel in open water — or worse, burning high-sulfur fuel inside the ECA, risking MARPOL violation with vessel detention, fines, and loss of P&I Club coverage</li>
+  </ul>
+</div>
+
+<p>An inline viscometer on the fuel supply line provides real-time visibility into the changeover transition, enabling controlled transitions that protect the engine while ensuring MARPOL compliance at the ECA boundary.</p>
+
+<h2>Compliance Documentation and Data Logging</h2>
+
+<p>MARPOL Annex VI requires vessels to maintain records of fuel oil changeover procedures, including the volume of low-sulfur fuel in each tank and the date, time, and position at the start and completion of changeover. Continuous viscosity data from an inline viscometer provides an additional layer of compliance documentation — a time-stamped log demonstrating correct fuel viscosity throughout the voyage. This data can be integrated with the vessel's Voyage Data Recorder (VDR) and electronic logbook systems.</p>
+
+</div>
+
+<div class="container">
+<div class="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item open">
+    <div class="faq-q">What viscosity should VLSFO be heated to for medium-speed engines?</div>
+    <div class="faq-a">VLSFO injection viscosity targets are the same as for HSFO: 10–15 cSt for medium-speed engines. However, the required heating temperature varies by blend — some VLSFO grades may reach target viscosity at 100°C, while others require heating to 130°C or more. Inline measurement eliminates the guesswork.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Can the PM6 measure both residual and distillate marine fuels?</div>
+    <div class="faq-a">Yes. The PM6's viscosity range of 0 to 10⁹ cP covers MGO/MDO distillates (2–11 cSt at 40°C) through RMK 700 residual fuel, without recalibration or range switching.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Is the PM6 approved by classification societies?</div>
+    <div class="faq-a">The PM Series carries ATEX/IECEx hazardous area certifications required for engine room installation. Specific type approval from individual classification societies (DNV, Lloyd's Register, ABS, BV, ClassNK) is available on request. Contact IntelliStone applications engineering for current certification status.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">How does the PM6 compare to a conventional ViscoTherm system?</div>
+    <div class="faq-a">Conventional ViscoTherm systems use a capillary or falling-piston viscometer that requires clean fuel and periodic recalibration. The PM6's torsional vibration technology has no moving parts, no narrow flow passages, and maintains calibration indefinitely — eliminating the maintenance burden of traditional marine viscometers.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Can the PM6 be retrofitted to an existing vessel?</div>
+    <div class="faq-a">Yes. The PM6 is available with a range of process connections (flanged and threaded) that can be installed at any accessible point in the fuel system. The 4–20 mA output is compatible with all major engine control and alarm systems.</div>
+  </div>
+</div>
+</div>
+
+<div class="container">
+<div class="conclusion">
+  <h3>Conclusion</h3>
+  <p>IMO 2020 fundamentally changed marine fuel management by introducing VLSFO blends with unpredictable viscosity behavior. The IntelliVISCO PM6 inline viscometer addresses the three key operational challenges created by this transition:</p>
+  <ul>
+    <li><strong>Engine protection</strong> — maintaining correct injection viscosity regardless of fuel blend composition</li>
+    <li><strong>Bunker receipt verification</strong> — documenting actual received fuel viscosity at the manifold in real time</li>
+    <li><strong>Compliance documentation</strong> — creating auditable viscosity records that support MARPOL changeover logging</li>
+  </ul>
+  <p style="margin-top:16px;margin-bottom:0;">For a vessel operator, the cost of one off-spec bunker delivery — or one ECA compliance violation — dwarfs the cost of permanent inline viscosity monitoring. The PM6 provides the continuous measurement data that enables proactive fuel management, engine protection, and regulatory compliance in the post-IMO 2020 marine fuel environment.</p>
+</div>
+</div>
+</article>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 IntelliStone Scientific (Hong Kong) Limited. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => q.parentElement.classList.toggle('open'));
+});
+</script>
+
+</body>
+</html>

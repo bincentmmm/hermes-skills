@@ -1,0 +1,33 @@
+{
+  "products": [],
+  "industries": [
+    {
+      "industries": [
+        "oil and gas",
+        "chemical processing",
+        "mining"
+      ],
+      "benchmark_clients": [],
+      "projects": [
+        "Integration of Rheonics SRV viscometer and SRD density meter with Precision Digital PD6830X Modbus scanner display in Ex areas to monitor viscosity, density, and temperature from up to 4 sensors in separate tanks"
+      ],
+      "url": "https://support.rheonics.com/en/support/solutions/articles/81000416097-explosion-proof-display-for-showing-measurement-data-from-rheonics-density-meter-and-viscometer-in-ex",
+      "brand": "Rheonics",
+      "page_type": "industry"
+    },
+    {
+      "industries": [
+        "industrial automation",
+        "manufacturing"
+      ],
+      "benchmark_clients": [],
+      "projects": [
+        "Connecting process density meter and viscometer to leading PLC"
+      ],
+      "url": "https://support.rheonics.com/en/support/solutions/articles/81000412005-connecting-process-density-meter-and-viscometer-to-leading-plc)[Senior",
+      "brand": "Rheonics",
+      "page_type": "industry"
+    }
+  ],
+  "content": []
+}

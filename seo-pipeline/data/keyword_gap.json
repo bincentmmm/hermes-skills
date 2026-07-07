@@ -1,0 +1,2607 @@
+{
+  "domain_comparison": [
+    {
+      "domain": "anton-paar.com",
+      "brand": "Anton Paar",
+      "total_kw": 5684,
+      "etv": 96965.034323534,
+      "pos1": 356,
+      "pos2_3": 543,
+      "pos4_10": 1014,
+      "top10": 1913,
+      "is_new": 0,
+      "visco_kw": 9,
+      "top_visco_kw": [
+        {
+          "cpc": 6.190000057220459,
+          "url": "https://wiki.anton-paar.com/en/basics-of-rheology/magnetorheology/",
+          "keyword": "magneto-rheological",
+          "search_volume": 135000,
+          "rank_absolute": 3
+        },
+        {
+          "cpc": 0,
+          "url": "https://wiki.anton-paar.com/en/basic-of-viscometry/",
+          "keyword": "viscosity",
+          "search_volume": 90500,
+          "rank_absolute": 27
+        },
+        {
+          "cpc": 0,
+          "url": "https://wiki.anton-paar.com/en/basic-of-viscometry/",
+          "keyword": "definition viscosity",
+          "search_volume": 33100,
+          "rank_absolute": 28
+        },
+        {
+          "cpc": 0,
+          "url": "https://wiki.anton-paar.com/en/water/",
+          "keyword": "viscosity for water",
+          "search_volume": 8100,
+          "rank_absolute": 2
+        },
+        {
+          "cpc": 0,
+          "url": "https://wiki.anton-paar.com/en/water/",
+          "keyword": "viscosity of h2o",
+          "search_volume": 8100,
+          "rank_absolute": 2
+        }
+      ]
+    },
+    {
+      "domain": "brookfieldengineering.com",
+      "brand": "Brookfield",
+      "total_kw": 1424,
+      "etv": 25747.13118848391,
+      "pos1": 81,
+      "pos2_3": 83,
+      "pos4_10": 247,
+      "top10": 411,
+      "is_new": 0,
+      "visco_kw": 32,
+      "top_visco_kw": [
+        {
+          "cpc": 0,
+          "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+          "keyword": "viscosities",
+          "search_volume": 90500,
+          "rank_absolute": 44
+        },
+        {
+          "cpc": 0,
+          "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+          "keyword": "viscosity",
+          "search_volume": 90500,
+          "rank_absolute": 7
+        },
+        {
+          "cpc": 0,
+          "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+          "keyword": "define viscosity",
+          "search_volume": 33100,
+          "rank_absolute": 6
+        },
+        {
+          "cpc": 0,
+          "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+          "keyword": "definition of viscosity",
+          "search_volume": 33100,
+          "rank_absolute": 28
+        },
+        {
+          "cpc": 0,
+          "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+          "keyword": "definition viscosity",
+          "search_volume": 33100,
+          "rank_absolute": 36
+        }
+      ]
+    },
+    {
+      "domain": "hydramotion.com",
+      "brand": "Hydramotion",
+      "total_kw": 647,
+      "etv": 9604.062997452915,
+      "pos1": 3,
+      "pos2_3": 52,
+      "pos4_10": 129,
+      "top10": 184,
+      "is_new": 0,
+      "visco_kw": 40,
+      "top_visco_kw": [
+        {
+          "cpc": 0,
+          "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+          "keyword": "viscosities",
+          "search_volume": 90500,
+          "rank_absolute": 29
+        },
+        {
+          "cpc": 0,
+          "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+          "keyword": "viscosity",
+          "search_volume": 90500,
+          "rank_absolute": 65
+        },
+        {
+          "cpc": 0,
+          "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+          "keyword": "viscosity viscous",
+          "search_volume": 90500,
+          "rank_absolute": 97
+        },
+        {
+          "cpc": 0,
+          "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+          "keyword": "define viscosity",
+          "search_volume": 33100,
+          "rank_absolute": 15
+        },
+        {
+          "cpc": 0,
+          "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+          "keyword": "definition of viscosity",
+          "search_volume": 33100,
+          "rank_absolute": 17
+        }
+      ]
+    },
+    {
+      "domain": "unchainedlabs.com",
+      "brand": "Unchained Labs",
+      "total_kw": 325,
+      "etv": 4217,
+      "pos1": 25,
+      "pos2_3": 0,
+      "pos4_10": 0,
+      "top10": 25,
+      "is_new": 0,
+      "visco_kw": 0,
+      "top_visco_kw": []
+    },
+    {
+      "domain": "rheonics.com",
+      "brand": "Rheonics",
+      "total_kw": 755,
+      "etv": 2505.930796602741,
+      "pos1": 5,
+      "pos2_3": 36,
+      "pos4_10": 91,
+      "top10": 132,
+      "is_new": 0,
+      "visco_kw": 23,
+      "top_visco_kw": [
+        {
+          "cpc": 0,
+          "url": "https://rheonics.com/viscosity/",
+          "keyword": "viscosities",
+          "search_volume": 90500,
+          "rank_absolute": 55
+        },
+        {
+          "cpc": 0,
+          "url": "https://rheonics.com/viscosity/",
+          "keyword": "viscosity",
+          "search_volume": 90500,
+          "rank_absolute": 33
+        },
+        {
+          "cpc": 0.3700000047683716,
+          "url": "https://rheonics.com/viscosity/",
+          "keyword": "unit of viscosity",
+          "search_volume": 6600,
+          "rank_absolute": 33
+        },
+        {
+          "cpc": 0.3700000047683716,
+          "url": "https://rheonics.com/viscosity/",
+          "keyword": "units of viscosity",
+          "search_volume": 6600,
+          "rank_absolute": 22
+        },
+        {
+          "cpc": 0.3700000047683716,
+          "url": "https://rheonics.com/viscosity/",
+          "keyword": "units viscosity",
+          "search_volume": 6600,
+          "rank_absolute": 17
+        }
+      ]
+    },
+    {
+      "domain": "westech-ind.com",
+      "brand": "Westech",
+      "total_kw": 314,
+      "etv": 1306,
+      "pos1": 3,
+      "pos2_3": 0,
+      "pos4_10": 0,
+      "top10": 3,
+      "is_new": 0,
+      "visco_kw": 0,
+      "top_visco_kw": []
+    },
+    {
+      "domain": "promix-solutions.com",
+      "brand": "Promix",
+      "total_kw": 24,
+      "etv": 659,
+      "pos1": 2,
+      "pos2_3": 0,
+      "pos4_10": 0,
+      "top10": 2,
+      "is_new": 0,
+      "visco_kw": 0,
+      "top_visco_kw": []
+    },
+    {
+      "domain": "cambridgeviscosity.com",
+      "brand": "Cambridge Viscosity",
+      "total_kw": 153,
+      "etv": 182.5829995535314,
+      "pos1": 1,
+      "pos2_3": 3,
+      "pos4_10": 26,
+      "top10": 30,
+      "is_new": 0,
+      "visco_kw": 45,
+      "top_visco_kw": [
+        {
+          "cpc": 7.630000114440918,
+          "url": "https://www.cambridgeviscosity.com/process-viscometers",
+          "keyword": "viscometer",
+          "search_volume": 2900,
+          "rank_absolute": 36
+        },
+        {
+          "cpc": 2.9700000286102295,
+          "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+          "keyword": "how measure viscosity",
+          "search_volume": 880,
+          "rank_absolute": 18
+        },
+        {
+          "cpc": 2.9700000286102295,
+          "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+          "keyword": "how to check viscosity",
+          "search_volume": 880,
+          "rank_absolute": 14
+        },
+        {
+          "cpc": 2.9700000286102295,
+          "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+          "keyword": "how to measure the viscosity",
+          "search_volume": 880,
+          "rank_absolute": 43
+        },
+        {
+          "cpc": 2.9700000286102295,
+          "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+          "keyword": "how to measure viscosity",
+          "search_volume": 880,
+          "rank_absolute": 10
+        }
+      ]
+    },
+    {
+      "domain": "sofraser.com",
+      "brand": "Sofraser",
+      "total_kw": 115,
+      "etv": 98.65199920907617,
+      "pos1": 0,
+      "pos2_3": 1,
+      "pos4_10": 9,
+      "top10": 10,
+      "is_new": 0,
+      "visco_kw": 49,
+      "top_visco_kw": [
+        {
+          "cpc": 0.3700000047683716,
+          "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+          "keyword": "viscosity measure unit",
+          "search_volume": 6600,
+          "rank_absolute": 98
+        },
+        {
+          "cpc": 0.3700000047683716,
+          "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+          "keyword": "viscosity measurement unit",
+          "search_volume": 6600,
+          "rank_absolute": 89
+        },
+        {
+          "cpc": 0.3700000047683716,
+          "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+          "keyword": "viscosity measuring unit",
+          "search_volume": 6600,
+          "rank_absolute": 75
+        },
+        {
+          "cpc": 0,
+          "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+          "keyword": "dynamic viscosity",
+          "search_volume": 2400,
+          "rank_absolute": 41
+        },
+        {
+          "cpc": 2.9700000286102295,
+          "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+          "keyword": "how can i measure viscosity",
+          "search_volume": 880,
+          "rank_absolute": 53
+        }
+      ]
+    },
+    {
+      "domain": "marimex.de",
+      "brand": "Marimex",
+      "total_kw": 3,
+      "etv": 10,
+      "pos1": 0,
+      "pos2_3": 0,
+      "pos4_10": 0,
+      "top10": 0,
+      "is_new": 0,
+      "visco_kw": 0,
+      "top_visco_kw": []
+    },
+    {
+      "domain": "intellistone-sci.com",
+      "brand": "IntelliStone",
+      "total_kw": 12,
+      "etv": 2,
+      "pos1": 0,
+      "pos2_3": 0,
+      "pos4_10": 0,
+      "top10": 0,
+      "is_new": 0,
+      "visco_kw": 0,
+      "top_visco_kw": []
+    }
+  ],
+  "keyword_gaps": [
+    {
+      "keyword": "viscosity",
+      "search_volume": 90500,
+      "cpc": 0,
+      "domains_ranking": 4,
+      "rankings": {
+        "rheonics.com": 33,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 7,
+        "hydramotion.com": 65,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 27
+      },
+      "gap_status": "critical",
+      "opportunity_score": 362000
+    },
+    {
+      "keyword": "viscosities",
+      "search_volume": 90500,
+      "cpc": 0,
+      "domains_ranking": 3,
+      "rankings": {
+        "rheonics.com": 55,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 44,
+        "hydramotion.com": 29,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 271500
+    },
+    {
+      "keyword": "magneto-rheological",
+      "search_volume": 135000,
+      "cpc": 6.190000057220459,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 3
+      },
+      "gap_status": "critical",
+      "opportunity_score": 135000
+    },
+    {
+      "keyword": "definition viscosity",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 3,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 36,
+        "hydramotion.com": 51,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 28
+      },
+      "gap_status": "critical",
+      "opportunity_score": 99300
+    },
+    {
+      "keyword": "viscosity viscous",
+      "search_volume": 90500,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 97,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 90500
+    },
+    {
+      "keyword": "define viscosity",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 6,
+        "hydramotion.com": 15,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 66200
+    },
+    {
+      "keyword": "definition of viscosity",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 28,
+        "hydramotion.com": 17,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 66200
+    },
+    {
+      "keyword": "definitions of viscosity",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 7,
+        "hydramotion.com": 19,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 66200
+    },
+    {
+      "keyword": "explain viscosity",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 8,
+        "hydramotion.com": 16,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 66200
+    },
+    {
+      "keyword": "viscosity def",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 9,
+        "hydramotion.com": 22,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 66200
+    },
+    {
+      "keyword": "viscosity defined",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 7,
+        "hydramotion.com": 20,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 66200
+    },
+    {
+      "keyword": "viscosity meaning",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 9,
+        "hydramotion.com": 43,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 66200
+    },
+    {
+      "keyword": "meaning of viscosity",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 38,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 33100
+    },
+    {
+      "keyword": "viscosity definition",
+      "search_volume": 33100,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 40,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 33100
+    },
+    {
+      "keyword": "viscosity measure unit",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 3,
+      "rankings": {
+        "rheonics.com": 31,
+        "sofraser.com": 98,
+        "brookfieldengineering.com": 56,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 19800
+    },
+    {
+      "keyword": "viscosity unit of measure",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 3,
+      "rankings": {
+        "rheonics.com": 39,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 49,
+        "hydramotion.com": 10,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 19800
+    },
+    {
+      "keyword": "viscosity measurement unit",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 3,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 89,
+        "brookfieldengineering.com": 7,
+        "hydramotion.com": 9,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 19800
+    },
+    {
+      "keyword": "what are viscosity",
+      "search_volume": 9900,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 6,
+        "hydramotion.com": 19,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 19800
+    },
+    {
+      "keyword": "what is viscosity",
+      "search_volume": 9900,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 8,
+        "hydramotion.com": 12,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 19800
+    },
+    {
+      "keyword": "viscosity for water",
+      "search_volume": 8100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 98,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 2
+      },
+      "gap_status": "critical",
+      "opportunity_score": 16200
+    },
+    {
+      "keyword": "viscosity of h2o",
+      "search_volume": 8100,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 93,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 2
+      },
+      "gap_status": "critical",
+      "opportunity_score": 16200
+    },
+    {
+      "keyword": "non newtonian fluids",
+      "search_volume": 14800,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 30,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 14800
+    },
+    {
+      "keyword": "unit of viscosity",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 33,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 7,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "units of viscosity",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 22,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 5,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "units viscosity",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 17,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 7,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "viscosity measurement units",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 33,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 12,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "viscosity measuring units",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 17,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 9,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "viscosity of unit",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 26,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 8,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "viscosity si units",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 33,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 10,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "viscosity unit",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 42,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 6,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "viscosity measuring unit",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 75,
+        "brookfieldengineering.com": 42,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "viscosity units",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 60,
+        "hydramotion.com": 4,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 13200
+    },
+    {
+      "keyword": "what is viscous",
+      "search_volume": 9900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 49,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 9900
+    },
+    {
+      "keyword": "viscosity of water",
+      "search_volume": 8100,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 2
+      },
+      "gap_status": "critical",
+      "opportunity_score": 8100
+    },
+    {
+      "keyword": "viscosity water",
+      "search_volume": 8100,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 2
+      },
+      "gap_status": "critical",
+      "opportunity_score": 8100
+    },
+    {
+      "keyword": "viscous water",
+      "search_volume": 8100,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 5
+      },
+      "gap_status": "critical",
+      "opportunity_score": 8100
+    },
+    {
+      "keyword": "water viscosity",
+      "search_volume": 8100,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": 2
+      },
+      "gap_status": "critical",
+      "opportunity_score": 8100
+    },
+    {
+      "keyword": "absolute viscosity",
+      "search_volume": 3600,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 44,
+        "hydramotion.com": 57,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 7200
+    },
+    {
+      "keyword": "what does viscosity mean",
+      "search_volume": 3600,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 9,
+        "hydramotion.com": 29,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 7200
+    },
+    {
+      "keyword": "viscosity units of measure",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 34,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 6600
+    },
+    {
+      "keyword": "viscosity si unit",
+      "search_volume": 6600,
+      "cpc": 0.3700000047683716,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 6,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 6600
+    },
+    {
+      "keyword": "viscometer",
+      "search_volume": 2900,
+      "cpc": 7.630000114440918,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 3,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 36,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 5800
+    },
+    {
+      "keyword": "viscosity high",
+      "search_volume": 2900,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 40,
+        "hydramotion.com": 66,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 5800
+    },
+    {
+      "keyword": "lowest viscosity",
+      "search_volume": 1900,
+      "cpc": 0.05999999865889549,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 54,
+        "hydramotion.com": 61,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 3800
+    },
+    {
+      "keyword": "abs viscosity",
+      "search_volume": 3600,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 55,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 3600
+    },
+    {
+      "keyword": "high viscosity vs low viscosity",
+      "search_volume": 1600,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": 47,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 91,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 3200
+    },
+    {
+      "keyword": "rheometer",
+      "search_volume": 2900,
+      "cpc": 40.630001068115234,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 10,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 2900
+    },
+    {
+      "keyword": "dynamic viscosity",
+      "search_volume": 2400,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 41,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 2400
+    },
+    {
+      "keyword": "low viscosity",
+      "search_volume": 1900,
+      "cpc": 0.05999999865889549,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 74,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "viscosity low",
+      "search_volume": 1900,
+      "cpc": 0.05999999865889549,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 74,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "dynamic viscosity si unit",
+      "search_volume": 1900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 10,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "dynamic viscosity si units",
+      "search_volume": 1900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 10,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "dynamic viscosity unit",
+      "search_volume": 1900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 11,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "dynamic viscosity units",
+      "search_volume": 1900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 11,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "low viscous",
+      "search_volume": 1900,
+      "cpc": 0.05999999865889549,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 92,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "lower viscosity",
+      "search_volume": 1900,
+      "cpc": 0.05999999865889549,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 48,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "unit of dynamic viscosity",
+      "search_volume": 1900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 11,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "units of dynamic viscosity",
+      "search_volume": 1900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 8,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "what is non newtonian",
+      "search_volume": 1900,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 40,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1900
+    },
+    {
+      "keyword": "how measure viscosity",
+      "search_volume": 880,
+      "cpc": 2.9700000286102295,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 22,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 18,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1760
+    },
+    {
+      "keyword": "how to measure the viscosity",
+      "search_volume": 880,
+      "cpc": 2.9700000286102295,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 54,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 43,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1760
+    },
+    {
+      "keyword": "how to measure viscosity",
+      "search_volume": 880,
+      "cpc": 2.9700000286102295,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 50,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 10,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1760
+    },
+    {
+      "keyword": "viscosity opposite",
+      "search_volume": 1600,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": 16,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1600
+    },
+    {
+      "keyword": "high viscosity definition",
+      "search_volume": 1300,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 51,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1300
+    },
+    {
+      "keyword": "high viscous meaning",
+      "search_volume": 1300,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 33,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1300
+    },
+    {
+      "keyword": "higher viscosity meaning",
+      "search_volume": 1300,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 61,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1300
+    },
+    {
+      "keyword": "viscosity of the liquid",
+      "search_volume": 1300,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 44,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1300
+    },
+    {
+      "keyword": "brookfield viscometer",
+      "search_volume": 1300,
+      "cpc": 2.3600001335144043,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": 1,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1300
+    },
+    {
+      "keyword": "measure viscosity",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 49,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 18,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1180
+    },
+    {
+      "keyword": "measurement for viscosity",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 65,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 67,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1180
+    },
+    {
+      "keyword": "measuring viscosity",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 54,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 51,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1180
+    },
+    {
+      "keyword": "viscosity how to measure",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 61,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 36,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1180
+    },
+    {
+      "keyword": "viscosity measure",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 65,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 56,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1180
+    },
+    {
+      "keyword": "viscosity measurement",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 51,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 44,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1180
+    },
+    {
+      "keyword": "viscosity measurements",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 60,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 52,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1180
+    },
+    {
+      "keyword": "symbol for viscosity",
+      "search_volume": 1000,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 26,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1000
+    },
+    {
+      "keyword": "symbol of viscosity",
+      "search_volume": 1000,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 27,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1000
+    },
+    {
+      "keyword": "what is the viscosity of water",
+      "search_volume": 1000,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 88,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1000
+    },
+    {
+      "keyword": "what is viscosity of water",
+      "search_volume": 1000,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": 98,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 1000
+    },
+    {
+      "keyword": "viscosity test",
+      "search_volume": 480,
+      "cpc": 5.099999904632568,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 66,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 45,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 960
+    },
+    {
+      "keyword": "viscosity testing",
+      "search_volume": 480,
+      "cpc": 5.099999904632568,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 62,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 59,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 960
+    },
+    {
+      "keyword": "how can i measure viscosity",
+      "search_volume": 880,
+      "cpc": 2.9700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 53,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 880
+    },
+    {
+      "keyword": "how is viscosity measured",
+      "search_volume": 880,
+      "cpc": 2.9700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 47,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 880
+    },
+    {
+      "keyword": "how to check viscosity",
+      "search_volume": 880,
+      "cpc": 2.9700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 14,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 880
+    },
+    {
+      "keyword": "viscosity and viscosity index",
+      "search_volume": 720,
+      "cpc": 1.090000033378601,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 44,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 720
+    },
+    {
+      "keyword": "viscosity index",
+      "search_volume": 720,
+      "cpc": 1.090000033378601,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 60,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 720
+    },
+    {
+      "keyword": "viscosity measuring",
+      "search_volume": 590,
+      "cpc": 5.539999961853027,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 64,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 590
+    },
+    {
+      "keyword": "capillary viscometer",
+      "search_volume": 590,
+      "cpc": 5.179999828338623,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 80,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 590
+    },
+    {
+      "keyword": "viscometer capillary",
+      "search_volume": 590,
+      "cpc": 5.179999828338623,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 62,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 590
+    },
+    {
+      "keyword": "viscosity tester",
+      "search_volume": 480,
+      "cpc": 5.099999904632568,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 44,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 480
+    },
+    {
+      "keyword": "calculate viscosity index",
+      "search_volume": 390,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 63,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 390
+    },
+    {
+      "keyword": "diesel fuel viscosity",
+      "search_volume": 390,
+      "cpc": 2.009999990463257,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 51,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 390
+    },
+    {
+      "keyword": "how to calculate viscosity",
+      "search_volume": 320,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 81,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measure instrument",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 20,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measurement device",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 35,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measurement equipment",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 30,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measurement instruments",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 46,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measurement tool",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 38,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measuring device",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 47,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measuring equipment",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 30,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity measuring tool",
+      "search_volume": 320,
+      "cpc": 2.4700000286102295,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 43,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "viscosity meter",
+      "search_volume": 320,
+      "cpc": 4,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 21,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 320
+    },
+    {
+      "keyword": "how do you measure viscosity of a liquid",
+      "search_volume": 140,
+      "cpc": 0.5699999928474426,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 55,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 66,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 280
+    },
+    {
+      "keyword": "how to measure viscosity of a liquid",
+      "search_volume": 140,
+      "cpc": 0.5699999928474426,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 72,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 66,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 280
+    },
+    {
+      "keyword": "inline viscosity meter",
+      "search_volume": 110,
+      "cpc": 4.170000076293945,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 15,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 6,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 220
+    },
+    {
+      "keyword": "portable viscometer",
+      "search_volume": 110,
+      "cpc": 8.069999694824219,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 16,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 44,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 220
+    },
+    {
+      "keyword": "viscometer portable",
+      "search_volume": 110,
+      "cpc": 8.069999694824219,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 15,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 22,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 220
+    },
+    {
+      "keyword": "oil viscosity index",
+      "search_volume": 210,
+      "cpc": 2.009999990463257,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 54,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 210
+    },
+    {
+      "keyword": "inline viscometer",
+      "search_volume": 90,
+      "cpc": 6.230000019073486,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 13,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 9,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 180
+    },
+    {
+      "keyword": "paint viscosity",
+      "search_volume": 170,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 47,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 170
+    },
+    {
+      "keyword": "viscosity in paint",
+      "search_volume": 170,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 27,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 170
+    },
+    {
+      "keyword": "what is dynamic viscosity",
+      "search_volume": 170,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 26,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 170
+    },
+    {
+      "keyword": "types of viscometer",
+      "search_volume": 170,
+      "cpc": 7.360000133514404,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 36,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 170
+    },
+    {
+      "keyword": "types of viscometers",
+      "search_volume": 170,
+      "cpc": 7.360000133514404,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 33,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 170
+    },
+    {
+      "keyword": "viscometer types",
+      "search_volume": 170,
+      "cpc": 7.360000133514404,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 29,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 170
+    },
+    {
+      "keyword": "viscosity printing",
+      "search_volume": 140,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 74,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 140
+    },
+    {
+      "keyword": "how to determine viscosity",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 2,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 77,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 69,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 140
+    },
+    {
+      "keyword": "how to measure oil viscosity",
+      "search_volume": 110,
+      "cpc": 0.9100000262260437,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 59,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 110
+    },
+    {
+      "keyword": "how to measure the viscosity of oil",
+      "search_volume": 110,
+      "cpc": 0.9100000262260437,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 61,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 110
+    },
+    {
+      "keyword": "viscosity is the measurement of the",
+      "search_volume": 110,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 89,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 110
+    },
+    {
+      "keyword": "digital viscometer",
+      "search_volume": 110,
+      "cpc": 11,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 80,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 110
+    },
+    {
+      "keyword": "digital viscometers",
+      "search_volume": 110,
+      "cpc": 11,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 81,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 110
+    },
+    {
+      "keyword": "digital viscosity meter",
+      "search_volume": 110,
+      "cpc": 11,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 77,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 110
+    },
+    {
+      "keyword": "calculating dynamic viscosity",
+      "search_volume": 90,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 39,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 90
+    },
+    {
+      "keyword": "define viscosity index",
+      "search_volume": 90,
+      "cpc": 5.349999904632568,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 80,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 90
+    },
+    {
+      "keyword": "line spread test viscosity",
+      "search_volume": 90,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 78,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 90
+    },
+    {
+      "keyword": "viscosity index definition",
+      "search_volume": 90,
+      "cpc": 5.349999904632568,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 70,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 90
+    },
+    {
+      "keyword": "viscosity index meaning",
+      "search_volume": 90,
+      "cpc": 5.349999904632568,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 50,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 90
+    },
+    {
+      "keyword": "paint viscosity tester",
+      "search_volume": 90,
+      "cpc": 3.8600001335144043,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 50,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 90
+    },
+    {
+      "keyword": "how to determine viscosity of a liquid",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 64,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "how to find dynamic viscosity",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 32,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "ink viscosity",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 36,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "method for measuring viscosity",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 47,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "methods for measuring viscosity",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 66,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "methods of measuring viscosity",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 46,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "methods to measure viscosity",
+      "search_volume": 70,
+      "cpc": 0,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": 62,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": null,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "lab viscometer",
+      "search_volume": 70,
+      "cpc": 11.25,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 20,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "lab viscometers",
+      "search_volume": 70,
+      "cpc": 7.210000038146973,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 11,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    },
+    {
+      "keyword": "laboratory viscometer",
+      "search_volume": 70,
+      "cpc": 7.210000038146973,
+      "domains_ranking": 1,
+      "rankings": {
+        "rheonics.com": null,
+        "sofraser.com": null,
+        "brookfieldengineering.com": null,
+        "hydramotion.com": null,
+        "cambridgeviscosity.com": 17,
+        "anton-paar.com": null
+      },
+      "gap_status": "critical",
+      "opportunity_score": 70
+    }
+  ],
+  "content_analysis": {
+    "industry_counts": {
+      "涂料/粘合剂": 4
+    },
+    "feature_counts": {
+      "动态粘度": 12,
+      "在线粘度测量": 4,
+      "毛细管流变学": 1
+    },
+    "cooccurrence": {}
+  },
+  "summary": {
+    "total_domains": 11,
+    "total_keywords_analyzed": 139,
+    "critical_gaps": 139,
+    "weak_gaps": 0,
+    "strong_positions": 0
+  }
+}

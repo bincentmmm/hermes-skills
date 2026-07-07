@@ -1,0 +1,145 @@
+{
+  "missing_domains": {
+    "unchainedlabs.com": {
+      "count": 325,
+      "etv": 4216.503646701574,
+      "pos1": 25,
+      "pos2_3": 44,
+      "pos4_10": 104
+    },
+    "promix-solutions.com": {
+      "count": 24,
+      "etv": 658.9019780158997,
+      "pos1": 2,
+      "pos2_3": 5,
+      "pos4_10": 6
+    },
+    "marimex.de": {
+      "count": 3,
+      "etv": 10.17300046235323,
+      "pos1": 0,
+      "pos2_3": 1,
+      "pos4_10": 0
+    },
+    "westech-ind.com": {
+      "count": 314,
+      "etv": 1305.536792755127,
+      "pos1": 3,
+      "pos2_3": 9,
+      "pos4_10": 49
+    },
+    "intellistone-sci.com": {
+      "count": 12,
+      "etv": 1.9739999920129776,
+      "pos1": 0,
+      "pos2_3": 0,
+      "pos4_10": 0
+    }
+  },
+  "page_keywords": {
+    "Rheonics Home": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "SRV Product": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "Brookfield Inline": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "Honeybun": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "Promix Inline": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "Sofraser Solution": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "VA100": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "L-Vis 510": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "SPCL372J": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "IntelliStone Inline": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "Hydramotion Home": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "Marimex Chem": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ],
+    "Marimex Food": [
+      {
+        "kw": "",
+        "sv": 0,
+        "rank": "?",
+        "cpc": 0
+      }
+    ]
+  }
+}

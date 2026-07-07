@@ -1,0 +1,3681 @@
+{
+  "rheonics.com": {
+    "domain": "rheonics.com",
+    "brand": "Rheonics",
+    "metrics": {
+      "total_keywords": 755,
+      "etv": 2505.930796602741,
+      "pos_1": 5,
+      "pos_2_3": 36,
+      "pos_4_10": 91,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosities",
+        "search_volume": 90500,
+        "rank_absolute": 55
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "emulsions definition",
+        "search_volume": 12100,
+        "rank_absolute": 14
+      },
+      {
+        "cpc": 1.0499999523162842,
+        "url": "https://rheonics.com/solutions-item/monitoring-enteric-coating-for-pharmaceutical-products-and-livestock-feed/",
+        "keyword": "enteric coating",
+        "search_volume": 6600,
+        "rank_absolute": 78
+      },
+      {
+        "cpc": 1.0499999523162842,
+        "url": "https://rheonics.com/solutions-item/monitoring-enteric-coating-for-pharmaceutical-products-and-livestock-feed/",
+        "keyword": "enteric coating drugs",
+        "search_volume": 6600,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "unit of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "units of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "units viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 17
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity measure unit",
+        "search_volume": 6600,
+        "rank_absolute": 31
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity measurement units",
+        "search_volume": 6600,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity measuring units",
+        "search_volume": 6600,
+        "rank_absolute": 17
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity of unit",
+        "search_volume": 6600,
+        "rank_absolute": 26
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity si units",
+        "search_volume": 6600,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity unit",
+        "search_volume": 6600,
+        "rank_absolute": 42
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity unit of measure",
+        "search_volume": 6600,
+        "rank_absolute": 39
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity units of measure",
+        "search_volume": 6600,
+        "rank_absolute": 34
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/measurement-device-repeatability-and-reproducibility/",
+        "keyword": "repeatability",
+        "search_volume": 3600,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "low viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 74
+      },
+      {
+        "cpc": 3.299999952316284,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000410678-profinet-fundamentals",
+        "keyword": "profinet",
+        "search_volume": 1900,
+        "rank_absolute": 16
+      },
+      {
+        "cpc": 13.9399995803833,
+        "url": "https://rheonics.com/what-is-cip-optimizing-cip-clean-in-place-systems-with-inline-viscosity-density-measurements/",
+        "keyword": "cip pipes",
+        "search_volume": 1600,
+        "rank_absolute": 41
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "high viscosity vs low viscosity",
+        "search_volume": 1600,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 5.760000228881836,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000417048-profibus-fundamentals",
+        "keyword": "profibus",
+        "search_volume": 1600,
+        "rank_absolute": 19
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "high viscosity definition",
+        "search_volume": 1300,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "high viscous meaning",
+        "search_volume": 1300,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "higher viscosity meaning",
+        "search_volume": 1300,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 9.40999984741211,
+        "url": "https://rheonics.com/solutions-item/sealant-and-adhesive-viscosity-rheology/",
+        "keyword": "sealant testing",
+        "search_volume": 1300,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity of the liquid",
+        "search_volume": 1300,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 1.25,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000400708-brix-degree-measurement-with-rheonics-process-concentration-meter-srd",
+        "keyword": "degrees brix",
+        "search_volume": 1000,
+        "rank_absolute": 84
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "symbol for viscosity",
+        "search_volume": 1000,
+        "rank_absolute": 26
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "symbol of viscosity",
+        "search_volume": 1000,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "what is the viscosity of water",
+        "search_volume": 1000,
+        "rank_absolute": 88
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "what is viscosity of water",
+        "search_volume": 1000,
+        "rank_absolute": 98
+      },
+      {
+        "cpc": 17.510000228881836,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000411900-degree-api-density-measurement-with-online-process-density-meter-srd",
+        "keyword": "api density",
+        "search_volume": 880,
+        "rank_absolute": 62
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "emulsion example",
+        "search_volume": 880,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "emulsion examples",
+        "search_volume": 880,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "emulsions examples",
+        "search_volume": 880,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 14.369999885559082,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000411433-ethernet-ip-fundamentals",
+        "keyword": "ethernet ip",
+        "search_volume": 880,
+        "rank_absolute": 39
+      },
+      {
+        "cpc": 14.369999885559082,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000411433-ethernet-ip-fundamentals",
+        "keyword": "ethernet/ip",
+        "search_volume": 880,
+        "rank_absolute": 31
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "ex of emulsion",
+        "search_volume": 880,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "example of an emulsion",
+        "search_volume": 880,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "example of emulsion",
+        "search_volume": 880,
+        "rank_absolute": 4
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "example of emulsions",
+        "search_volume": 880,
+        "rank_absolute": 5
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "examples of emulsification",
+        "search_volume": 880,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "examples of emulsion",
+        "search_volume": 880,
+        "rank_absolute": 5
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/what-are-emulsions-examples-features-preparation/",
+        "keyword": "examples of emulsions",
+        "search_volume": 880,
+        "rank_absolute": 4
+      },
+      {
+        "cpc": 14.369999885559082,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000411433-ethernet-ip-fundamentals",
+        "keyword": "ip ethernet",
+        "search_volume": 880,
+        "rank_absolute": 21
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/solutions-item/monitoring-enteric-coating-for-pharmaceutical-products-and-livestock-feed/",
+        "keyword": "what does enteric coated mean",
+        "search_volume": 880,
+        "rank_absolute": 97
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/solutions-item/monitoring-enteric-coating-for-pharmaceutical-products-and-livestock-feed/",
+        "keyword": "what does enteric-coated mean",
+        "search_volume": 880,
+        "rank_absolute": 93
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.rheonics.com/en/support/solutions/articles/81000412287-hart-fundamentals",
+        "keyword": "what is a hart",
+        "search_volume": 880,
+        "rank_absolute": 19
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/solutions-item/monitoring-enteric-coating-for-pharmaceutical-products-and-livestock-feed/",
+        "keyword": "what is enteric coating",
+        "search_volume": 720,
+        "rank_absolute": 51
+      }
+    ],
+    "visco_keywords": [
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosities",
+        "search_volume": 90500,
+        "rank_absolute": 55
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "unit of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "units of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "units viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 17
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity measure unit",
+        "search_volume": 6600,
+        "rank_absolute": 31
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity measurement units",
+        "search_volume": 6600,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity measuring units",
+        "search_volume": 6600,
+        "rank_absolute": 17
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity of unit",
+        "search_volume": 6600,
+        "rank_absolute": 26
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity si units",
+        "search_volume": 6600,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity unit",
+        "search_volume": 6600,
+        "rank_absolute": 42
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity unit of measure",
+        "search_volume": 6600,
+        "rank_absolute": 39
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity units of measure",
+        "search_volume": 6600,
+        "rank_absolute": 34
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "low viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 74
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "high viscosity vs low viscosity",
+        "search_volume": 1600,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "high viscosity definition",
+        "search_volume": 1300,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "high viscous meaning",
+        "search_volume": 1300,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "higher viscosity meaning",
+        "search_volume": 1300,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "viscosity of the liquid",
+        "search_volume": 1300,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "symbol for viscosity",
+        "search_volume": 1000,
+        "rank_absolute": 26
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "symbol of viscosity",
+        "search_volume": 1000,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "what is the viscosity of water",
+        "search_volume": 1000,
+        "rank_absolute": 88
+      },
+      {
+        "cpc": 0,
+        "url": "https://rheonics.com/viscosity/",
+        "keyword": "what is viscosity of water",
+        "search_volume": 1000,
+        "rank_absolute": 98
+      }
+    ]
+  },
+  "sofraser.com": {
+    "domain": "sofraser.com",
+    "brand": "Sofraser",
+    "metrics": {
+      "total_keywords": 115,
+      "etv": 98.65199920907617,
+      "pos_1": 0,
+      "pos_2_3": 1,
+      "pos_4_10": 9,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measure unit",
+        "search_volume": 6600,
+        "rank_absolute": 98
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measurement unit",
+        "search_volume": 6600,
+        "rank_absolute": 89
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measuring unit",
+        "search_volume": 6600,
+        "rank_absolute": 75
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "dynamic viscosity",
+        "search_volume": 2400,
+        "rank_absolute": 41
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how can i measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 53
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how is viscosity measured",
+        "search_volume": 880,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure the viscosity",
+        "search_volume": 880,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 1.090000033378601,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity and viscosity index",
+        "search_volume": 720,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 1.090000033378601,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity index",
+        "search_volume": 720,
+        "rank_absolute": 60
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "measure viscosity",
+        "search_volume": 590,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "measurement for viscosity",
+        "search_volume": 590,
+        "rank_absolute": 65
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "measuring viscosity",
+        "search_volume": 590,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity how to measure",
+        "search_volume": 590,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measure",
+        "search_volume": 590,
+        "rank_absolute": 65
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measurement",
+        "search_volume": 590,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measurements",
+        "search_volume": 590,
+        "rank_absolute": 60
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measuring",
+        "search_volume": 590,
+        "rank_absolute": 64
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity test",
+        "search_volume": 480,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity testing",
+        "search_volume": 480,
+        "rank_absolute": 62
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "calculate viscosity index",
+        "search_volume": 390,
+        "rank_absolute": 63
+      },
+      {
+        "cpc": 2.009999990463257,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "oil viscosity index",
+        "search_volume": 210,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/viscosite-paint-mastery-application/",
+        "keyword": "paint viscosity",
+        "search_volume": 170,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/viscosite-paint-mastery-application/",
+        "keyword": "viscosity in paint",
+        "search_volume": 170,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "what is dynamic viscosity",
+        "search_volume": 170,
+        "rank_absolute": 26
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how do you measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 55
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 72
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/coatings/ink-viscosity-for-flexographic-printing/",
+        "keyword": "viscosity printing",
+        "search_volume": 140,
+        "rank_absolute": 74
+      },
+      {
+        "cpc": 0.9100000262260437,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure oil viscosity",
+        "search_volume": 110,
+        "rank_absolute": 59
+      },
+      {
+        "cpc": 0.9100000262260437,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure the viscosity of oil",
+        "search_volume": 110,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 4.170000076293945,
+        "url": "https://www.sofraser.com/solutions/in-line-viscometer/",
+        "keyword": "inline viscosity meter",
+        "search_volume": 110,
+        "rank_absolute": 15
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.sofraser.com/products/pivi-portable-viscometer/",
+        "keyword": "portable viscometer",
+        "search_volume": 110,
+        "rank_absolute": 16
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.sofraser.com/products/pivi-portable-viscometer/",
+        "keyword": "viscometer portable",
+        "search_volume": 110,
+        "rank_absolute": 15
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity is the measurement of the",
+        "search_volume": 110,
+        "rank_absolute": 89
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "calculating dynamic viscosity",
+        "search_volume": 90,
+        "rank_absolute": 39
+      },
+      {
+        "cpc": 5.349999904632568,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "define viscosity index",
+        "search_volume": 90,
+        "rank_absolute": 80
+      },
+      {
+        "cpc": 6.230000019073486,
+        "url": "https://www.sofraser.com/solutions/in-line-viscometer/",
+        "keyword": "inline viscometer",
+        "search_volume": 90,
+        "rank_absolute": 13
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "line spread test viscosity",
+        "search_volume": 90,
+        "rank_absolute": 78
+      },
+      {
+        "cpc": 5.349999904632568,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity index definition",
+        "search_volume": 90,
+        "rank_absolute": 70
+      },
+      {
+        "cpc": 5.349999904632568,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity index meaning",
+        "search_volume": 90,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to determine viscosity",
+        "search_volume": 70,
+        "rank_absolute": 77
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to determine viscosity of a liquid",
+        "search_volume": 70,
+        "rank_absolute": 64
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "how to find dynamic viscosity",
+        "search_volume": 70,
+        "rank_absolute": 32
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/coatings/ink-viscosity-for-flexographic-printing/",
+        "keyword": "ink viscosity",
+        "search_volume": 70,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "method for measuring viscosity",
+        "search_volume": 70,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "methods for measuring viscosity",
+        "search_volume": 70,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "methods of measuring viscosity",
+        "search_volume": 70,
+        "rank_absolute": 46
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "methods to measure viscosity",
+        "search_volume": 70,
+        "rank_absolute": 62
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/visbreaking-in-petroleum-refineries/",
+        "keyword": "visbreaker",
+        "search_volume": 70,
+        "rank_absolute": 41
+      }
+    ],
+    "visco_keywords": [
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measure unit",
+        "search_volume": 6600,
+        "rank_absolute": 98
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measurement unit",
+        "search_volume": 6600,
+        "rank_absolute": 89
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measuring unit",
+        "search_volume": 6600,
+        "rank_absolute": 75
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "dynamic viscosity",
+        "search_volume": 2400,
+        "rank_absolute": 41
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how can i measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 53
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how is viscosity measured",
+        "search_volume": 880,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure the viscosity",
+        "search_volume": 880,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 1.090000033378601,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity and viscosity index",
+        "search_volume": 720,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 1.090000033378601,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity index",
+        "search_volume": 720,
+        "rank_absolute": 60
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "measure viscosity",
+        "search_volume": 590,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "measurement for viscosity",
+        "search_volume": 590,
+        "rank_absolute": 65
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "measuring viscosity",
+        "search_volume": 590,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity how to measure",
+        "search_volume": 590,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measure",
+        "search_volume": 590,
+        "rank_absolute": 65
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measurement",
+        "search_volume": 590,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measurements",
+        "search_volume": 590,
+        "rank_absolute": 60
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity measuring",
+        "search_volume": 590,
+        "rank_absolute": 64
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity test",
+        "search_volume": 480,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity testing",
+        "search_volume": 480,
+        "rank_absolute": 62
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "calculate viscosity index",
+        "search_volume": 390,
+        "rank_absolute": 63
+      },
+      {
+        "cpc": 2.009999990463257,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "oil viscosity index",
+        "search_volume": 210,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/viscosite-paint-mastery-application/",
+        "keyword": "paint viscosity",
+        "search_volume": 170,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/viscosite-paint-mastery-application/",
+        "keyword": "viscosity in paint",
+        "search_volume": 170,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "what is dynamic viscosity",
+        "search_volume": 170,
+        "rank_absolute": 26
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how do you measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 55
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 72
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/coatings/ink-viscosity-for-flexographic-printing/",
+        "keyword": "viscosity printing",
+        "search_volume": 140,
+        "rank_absolute": 74
+      },
+      {
+        "cpc": 0.9100000262260437,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure oil viscosity",
+        "search_volume": 110,
+        "rank_absolute": 59
+      },
+      {
+        "cpc": 0.9100000262260437,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to measure the viscosity of oil",
+        "search_volume": 110,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 4.170000076293945,
+        "url": "https://www.sofraser.com/solutions/in-line-viscometer/",
+        "keyword": "inline viscosity meter",
+        "search_volume": 110,
+        "rank_absolute": 15
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.sofraser.com/products/pivi-portable-viscometer/",
+        "keyword": "portable viscometer",
+        "search_volume": 110,
+        "rank_absolute": 16
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.sofraser.com/products/pivi-portable-viscometer/",
+        "keyword": "viscometer portable",
+        "search_volume": 110,
+        "rank_absolute": 15
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "viscosity is the measurement of the",
+        "search_volume": 110,
+        "rank_absolute": 89
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "calculating dynamic viscosity",
+        "search_volume": 90,
+        "rank_absolute": 39
+      },
+      {
+        "cpc": 5.349999904632568,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "define viscosity index",
+        "search_volume": 90,
+        "rank_absolute": 80
+      },
+      {
+        "cpc": 6.230000019073486,
+        "url": "https://www.sofraser.com/solutions/in-line-viscometer/",
+        "keyword": "inline viscometer",
+        "search_volume": 90,
+        "rank_absolute": 13
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "line spread test viscosity",
+        "search_volume": 90,
+        "rank_absolute": 78
+      },
+      {
+        "cpc": 5.349999904632568,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity index definition",
+        "search_volume": 90,
+        "rank_absolute": 70
+      },
+      {
+        "cpc": 5.349999904632568,
+        "url": "https://www.sofraser.com/news/viscosity-index/",
+        "keyword": "viscosity index meaning",
+        "search_volume": 90,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to determine viscosity",
+        "search_volume": 70,
+        "rank_absolute": 77
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "how to determine viscosity of a liquid",
+        "search_volume": 70,
+        "rank_absolute": 64
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/measurement-of-the-dynamic-viscosity/",
+        "keyword": "how to find dynamic viscosity",
+        "search_volume": 70,
+        "rank_absolute": 32
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/coatings/ink-viscosity-for-flexographic-printing/",
+        "keyword": "ink viscosity",
+        "search_volume": 70,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "method for measuring viscosity",
+        "search_volume": 70,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "methods for measuring viscosity",
+        "search_volume": 70,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "methods of measuring viscosity",
+        "search_volume": 70,
+        "rank_absolute": 46
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.sofraser.com/news/how-to-measure-the-viscosity-of-a-fluid/",
+        "keyword": "methods to measure viscosity",
+        "search_volume": 70,
+        "rank_absolute": 62
+      }
+    ]
+  },
+  "brookfieldengineering.com": {
+    "domain": "brookfieldengineering.com",
+    "brand": "Brookfield",
+    "metrics": {
+      "total_keywords": 1424,
+      "etv": 25747.13118848391,
+      "pos_1": 81,
+      "pos_2_3": 83,
+      "pos_4_10": 247,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosities",
+        "search_volume": 90500,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "define viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "definition of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 28
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "definition viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "definitions of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "explain viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "meaning of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 38
+      },
+      {
+        "cpc": 0,
+        "url": "https://store.brookfieldengineering.com/blog/what-is-viscosity-why-is-it-important-for-fluids-characterization/",
+        "keyword": "viscosity def",
+        "search_volume": 33100,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity defined",
+        "search_volume": 33100,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity meaning",
+        "search_volume": 33100,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0.6499999761581421,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "guaifenesin and dextromethorphan",
+        "search_volume": 18100,
+        "rank_absolute": 91
+      },
+      {
+        "cpc": 0.019999999552965164,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "temperature in arizona usa",
+        "search_volume": 18100,
+        "rank_absolute": 76
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "what are viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0,
+        "url": "https://store.brookfieldengineering.com/blog/what-is-viscosity-why-is-it-important-for-fluids-characterization/",
+        "keyword": "what is viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 2.369999885559082,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "brookfield brookfield",
+        "search_volume": 8100,
+        "rank_absolute": 29
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity for water",
+        "search_volume": 8100,
+        "rank_absolute": 98
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity of h2o",
+        "search_volume": 8100,
+        "rank_absolute": 93
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "what is centistoke",
+        "search_volume": 8100,
+        "rank_absolute": 58
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity measure unit",
+        "search_volume": 6600,
+        "rank_absolute": 56
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/brookfield-university/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity measurement unit",
+        "search_volume": 6600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/brookfield-university/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity measurement units",
+        "search_volume": 6600,
+        "rank_absolute": 12
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/products/viscometers/laboratory-viscometers/ku-3-viscometer",
+        "keyword": "viscosity measuring unit",
+        "search_volume": 6600,
+        "rank_absolute": 42
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/brookfield-university/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity measuring units",
+        "search_volume": 6600,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity unit of measure",
+        "search_volume": 6600,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity units",
+        "search_volume": 6600,
+        "rank_absolute": 60
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "abs viscosity",
+        "search_volume": 3600,
+        "rank_absolute": 55
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "absolute viscosity",
+        "search_volume": 3600,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 0.2800000011920929,
+        "url": "https://store.brookfieldengineering.com/cap-mineral-oil-fluids/",
+        "keyword": "cap oil",
+        "search_volume": 3600,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 3.369999885559082,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "scientific equipment",
+        "search_volume": 3600,
+        "rank_absolute": 76
+      },
+      {
+        "cpc": 0,
+        "url": "https://store.brookfieldengineering.com/blog/what-is-viscosity-why-is-it-important-for-fluids-characterization/",
+        "keyword": "what does viscosity mean",
+        "search_volume": 3600,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0.38999998569488525,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "engineering laboratories",
+        "search_volume": 2900,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 40.630001068115234,
+        "url": "https://www.brookfieldengineering.com/products/rheometers",
+        "keyword": "rheometer",
+        "search_volume": 2900,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 7.630000114440918,
+        "url": "https://store.brookfieldengineering.com/instruments/viscometers/",
+        "keyword": "viscometer",
+        "search_volume": 2900,
+        "rank_absolute": 3
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity high",
+        "search_volume": 2900,
+        "rank_absolute": 40
+      },
+      {
+        "cpc": 4.309999942779541,
+        "url": "https://store.brookfieldengineering.com/refrigerated-water-baths/",
+        "keyword": "water bath",
+        "search_volume": 2900,
+        "rank_absolute": 77
+      },
+      {
+        "cpc": 4.309999942779541,
+        "url": "https://www.brookfieldengineering.com/products/temperature-control/water-baths",
+        "keyword": "water baths",
+        "search_volume": 2900,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 0.9200000166893005,
+        "url": "https://www.brookfieldengineering.com/-/media/ametekbrookfield/manuals/lab%20viscometers/dve%20instructions.pdf?la=en",
+        "keyword": "brookfield dve",
+        "search_volume": 2400,
+        "rank_absolute": 1
+      },
+      {
+        "cpc": 1.7200000286102295,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "measure instrument",
+        "search_volume": 2400,
+        "rank_absolute": 98
+      },
+      {
+        "cpc": 1.7200000286102295,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "measurement instrument",
+        "search_volume": 2400,
+        "rank_absolute": 96
+      },
+      {
+        "cpc": 3.6700000762939453,
+        "url": "https://www.brookfieldengineering.com/",
+        "keyword": "laboratory tools",
+        "search_volume": 1900,
+        "rank_absolute": 124
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "lowest viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity low",
+        "search_volume": 1900,
+        "rank_absolute": 74
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/brookfield-university/learning-center/learn-about-powder-flow-analysis/what-is-powder-flow-analysis",
+        "keyword": "what is flowability",
+        "search_volume": 1900,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity",
+        "keyword": "high viscosity vs low viscosity",
+        "search_volume": 1600,
+        "rank_absolute": 91
+      },
+      {
+        "cpc": 0.8100000023841858,
+        "url": "https://www.brookfieldengineering.com/applications/texture-applications/food-and-beverage/butter-and-margarine",
+        "keyword": "ingredients of margarine",
+        "search_volume": 1600,
+        "rank_absolute": 85
+      },
+      {
+        "cpc": 0.8100000023841858,
+        "url": "https://www.brookfieldengineering.com/applications/texture-applications/food-and-beverage/butter-and-margarine",
+        "keyword": "margarine ingredient",
+        "search_volume": 1600,
+        "rank_absolute": 82
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/blogs/2015/april/moisture-in-oils-the-three-headed-beast",
+        "keyword": "oil in water",
+        "search_volume": 1600,
+        "rank_absolute": 75
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/blogs/2015/april/moisture-in-oils-the-three-headed-beast",
+        "keyword": "oil-in water",
+        "search_volume": 1600,
+        "rank_absolute": 76
+      },
+      {
+        "cpc": 2.3600001335144043,
+        "url": "https://www.brookfieldengineering.com/products/viscometers",
+        "keyword": "brookfield viscometer",
+        "search_volume": 1300,
+        "rank_absolute": 1
+      }
+    ],
+    "visco_keywords": [
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosities",
+        "search_volume": 90500,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "define viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "definition of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 28
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "definition viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "definitions of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "explain viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "meaning of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 38
+      },
+      {
+        "cpc": 0,
+        "url": "https://store.brookfieldengineering.com/blog/what-is-viscosity-why-is-it-important-for-fluids-characterization/",
+        "keyword": "viscosity def",
+        "search_volume": 33100,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity defined",
+        "search_volume": 33100,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity meaning",
+        "search_volume": 33100,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "what are viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0,
+        "url": "https://store.brookfieldengineering.com/blog/what-is-viscosity-why-is-it-important-for-fluids-characterization/",
+        "keyword": "what is viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity for water",
+        "search_volume": 8100,
+        "rank_absolute": 98
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity of h2o",
+        "search_volume": 8100,
+        "rank_absolute": 93
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity measure unit",
+        "search_volume": 6600,
+        "rank_absolute": 56
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/brookfield-university/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity measurement unit",
+        "search_volume": 6600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/brookfield-university/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity measurement units",
+        "search_volume": 6600,
+        "rank_absolute": 12
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/products/viscometers/laboratory-viscometers/ku-3-viscometer",
+        "keyword": "viscosity measuring unit",
+        "search_volume": 6600,
+        "rank_absolute": 42
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/brookfield-university/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "viscosity measuring units",
+        "search_volume": 6600,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity unit of measure",
+        "search_volume": 6600,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity units",
+        "search_volume": 6600,
+        "rank_absolute": 60
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "abs viscosity",
+        "search_volume": 3600,
+        "rank_absolute": 55
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "absolute viscosity",
+        "search_volume": 3600,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 0,
+        "url": "https://store.brookfieldengineering.com/blog/what-is-viscosity-why-is-it-important-for-fluids-characterization/",
+        "keyword": "what does viscosity mean",
+        "search_volume": 3600,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 40.630001068115234,
+        "url": "https://www.brookfieldengineering.com/products/rheometers",
+        "keyword": "rheometer",
+        "search_volume": 2900,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 7.630000114440918,
+        "url": "https://store.brookfieldengineering.com/instruments/viscometers/",
+        "keyword": "viscometer",
+        "search_volume": 2900,
+        "rank_absolute": 3
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity high",
+        "search_volume": 2900,
+        "rank_absolute": 40
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity/what-is-viscosity",
+        "keyword": "lowest viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 54
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://www.brookfieldengineering.com/resourcelibrary/what-is-viscosity",
+        "keyword": "viscosity low",
+        "search_volume": 1900,
+        "rank_absolute": 74
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.brookfieldengineering.com/learning-center/learn-about-viscosity",
+        "keyword": "high viscosity vs low viscosity",
+        "search_volume": 1600,
+        "rank_absolute": 91
+      },
+      {
+        "cpc": 2.3600001335144043,
+        "url": "https://www.brookfieldengineering.com/products/viscometers",
+        "keyword": "brookfield viscometer",
+        "search_volume": 1300,
+        "rank_absolute": 1
+      }
+    ]
+  },
+  "hydramotion.com": {
+    "domain": "hydramotion.com",
+    "brand": "Hydramotion",
+    "metrics": {
+      "total_keywords": 647,
+      "etv": 9604.062997452915,
+      "pos_1": 3,
+      "pos_2_3": 52,
+      "pos_4_10": 129,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosities",
+        "search_volume": 90500,
+        "rank_absolute": 29
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 65
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity viscous",
+        "search_volume": 90500,
+        "rank_absolute": 97
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "define viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 15
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "definition of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 17
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "definition viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "definitions of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 19
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "explain viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 16
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity def",
+        "search_volume": 33100,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity defined",
+        "search_volume": 33100,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity definition",
+        "search_volume": 33100,
+        "rank_absolute": 40
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity meaning",
+        "search_volume": 33100,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/17938355267857-Non-Newtonian-fluids",
+        "keyword": "non newtonian fluids",
+        "search_volume": 14800,
+        "rank_absolute": 30
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what are viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 19
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "what does centipoise mean",
+        "search_volume": 9900,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what is viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 12
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what is viscous",
+        "search_volume": 9900,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "unit of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "units of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 5
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "units viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "viscosity measurement unit",
+        "search_volume": 6600,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "viscosity of unit",
+        "search_volume": 6600,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "viscosity si unit",
+        "search_volume": 6600,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "viscosity si units",
+        "search_volume": 6600,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "viscosity unit",
+        "search_volume": 6600,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "viscosity unit of measure",
+        "search_volume": 6600,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "viscosity units",
+        "search_volume": 6600,
+        "rank_absolute": 4
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "absolute viscosity",
+        "search_volume": 3600,
+        "rank_absolute": 57
+      },
+      {
+        "cpc": 26.850000381469727,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "centipoise definition",
+        "search_volume": 3600,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what does viscosity mean",
+        "search_volume": 3600,
+        "rank_absolute": 29
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "viscosity high",
+        "search_volume": 2900,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "centipoise of water",
+        "search_volume": 1900,
+        "rank_absolute": 45
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "centipoise water",
+        "search_volume": 1900,
+        "rank_absolute": 21
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "dynamic viscosity si unit",
+        "search_volume": 1900,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "dynamic viscosity si units",
+        "search_volume": 1900,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "dynamic viscosity unit",
+        "search_volume": 1900,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "dynamic viscosity units",
+        "search_volume": 1900,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "low viscous",
+        "search_volume": 1900,
+        "rank_absolute": 92
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "lower viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 48
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "lowest viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "unit of dynamic viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "units of dynamic viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/17938355267857-Non-Newtonian-fluids",
+        "keyword": "what is non newtonian",
+        "search_volume": 1900,
+        "rank_absolute": 40
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "centipoise unit",
+        "search_volume": 1600,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "centipoise units",
+        "search_volume": 1600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "poise unit",
+        "search_volume": 1600,
+        "rank_absolute": 14
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "poise units",
+        "search_volume": 1600,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity opposite",
+        "search_volume": 1600,
+        "rank_absolute": 16
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "centipoise",
+        "search_volume": 1300,
+        "rank_absolute": 23
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "centipoises",
+        "search_volume": 1300,
+        "rank_absolute": 32
+      }
+    ],
+    "visco_keywords": [
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosities",
+        "search_volume": 90500,
+        "rank_absolute": 29
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 65
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity viscous",
+        "search_volume": 90500,
+        "rank_absolute": 97
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "define viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 15
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "definition of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 17
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "definition viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "definitions of viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 19
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "explain viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 16
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity def",
+        "search_volume": 33100,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity defined",
+        "search_volume": 33100,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity definition",
+        "search_volume": 33100,
+        "rank_absolute": 40
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity meaning",
+        "search_volume": 33100,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/17938355267857-Non-Newtonian-fluids",
+        "keyword": "non newtonian fluids",
+        "search_volume": 14800,
+        "rank_absolute": 30
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what are viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 19
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what is viscosity",
+        "search_volume": 9900,
+        "rank_absolute": 12
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what is viscous",
+        "search_volume": 9900,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "unit of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "units of viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 5
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "units viscosity",
+        "search_volume": 6600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "viscosity measurement unit",
+        "search_volume": 6600,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "viscosity of unit",
+        "search_volume": 6600,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "viscosity si unit",
+        "search_volume": 6600,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/en/technical/units-of-viscosity",
+        "keyword": "viscosity si units",
+        "search_volume": 6600,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "viscosity unit",
+        "search_volume": 6600,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "viscosity unit of measure",
+        "search_volume": 6600,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0.3700000047683716,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "viscosity units",
+        "search_volume": 6600,
+        "rank_absolute": 4
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "absolute viscosity",
+        "search_volume": 3600,
+        "rank_absolute": 57
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "what does viscosity mean",
+        "search_volume": 3600,
+        "rank_absolute": 29
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "viscosity high",
+        "search_volume": 2900,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "dynamic viscosity si unit",
+        "search_volume": 1900,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "dynamic viscosity si units",
+        "search_volume": 1900,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/es/technical/units-of-viscosity",
+        "keyword": "dynamic viscosity unit",
+        "search_volume": 1900,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "dynamic viscosity units",
+        "search_volume": 1900,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "low viscous",
+        "search_volume": 1900,
+        "rank_absolute": 92
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "lower viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 48
+      },
+      {
+        "cpc": 0.05999999865889549,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18957435475601-Viscosity-the-basics",
+        "keyword": "lowest viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "unit of dynamic viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.hydramotion.com/uploads/view/20160224144736_Hydramotion_Viscosity_Units.pdf",
+        "keyword": "units of dynamic viscosity",
+        "search_volume": 1900,
+        "rank_absolute": 8
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/17938355267857-Non-Newtonian-fluids",
+        "keyword": "what is non newtonian",
+        "search_volume": 1900,
+        "rank_absolute": 40
+      },
+      {
+        "cpc": 0,
+        "url": "https://support.hydramotion.com/hc/en-gb/articles/18952066679569-What-is-Viscosity",
+        "keyword": "viscosity opposite",
+        "search_volume": 1600,
+        "rank_absolute": 16
+      }
+    ]
+  },
+  "cambridgeviscosity.com": {
+    "domain": "cambridgeviscosity.com",
+    "brand": "Cambridge Viscosity",
+    "metrics": {
+      "total_keywords": 153,
+      "etv": 182.5829995535314,
+      "pos_1": 1,
+      "pos_2_3": 3,
+      "pos_4_10": 26,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [
+      {
+        "cpc": 7.630000114440918,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "viscometer",
+        "search_volume": 2900,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 1.559999942779541,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-connect-a-lemo-push-pull-connector",
+        "keyword": "lemosa connector",
+        "search_volume": 1900,
+        "rank_absolute": 21
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to check viscosity",
+        "search_volume": 880,
+        "rank_absolute": 14
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to measure the viscosity",
+        "search_volume": 880,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 5.179999828338623,
+        "url": "https://www.cambridgeviscosity.com/in-line-and-in-tank-process-viscometers",
+        "keyword": "capillary viscometer",
+        "search_volume": 590,
+        "rank_absolute": 80
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "measure viscosity",
+        "search_volume": 590,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "measurement for viscosity",
+        "search_volume": 590,
+        "rank_absolute": 67
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "measuring viscosity",
+        "search_volume": 590,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 5.179999828338623,
+        "url": "https://www.cambridgeviscosity.com/in-line-and-in-tank-process-viscometers",
+        "keyword": "viscometer capillary",
+        "search_volume": 590,
+        "rank_absolute": 62
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity how to measure",
+        "search_volume": 590,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity measure",
+        "search_volume": 590,
+        "rank_absolute": 56
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity measurement",
+        "search_volume": 590,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity measurements",
+        "search_volume": 590,
+        "rank_absolute": 52
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity test",
+        "search_volume": 480,
+        "rank_absolute": 45
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.cambridgeviscosity.com/temperature-controlled-viscometer",
+        "keyword": "viscosity tester",
+        "search_volume": 480,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity testing",
+        "search_volume": 480,
+        "rank_absolute": 59
+      },
+      {
+        "cpc": 2.009999990463257,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/diesel-viscosity",
+        "keyword": "diesel fuel viscosity",
+        "search_volume": 390,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to calculate viscosity",
+        "search_volume": 320,
+        "rank_absolute": 81
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measure instrument",
+        "search_volume": 320,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measurement device",
+        "search_volume": 320,
+        "rank_absolute": 35
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measurement equipment",
+        "search_volume": 320,
+        "rank_absolute": 30
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/process-sensors",
+        "keyword": "viscosity measurement instruments",
+        "search_volume": 320,
+        "rank_absolute": 46
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measurement tool",
+        "search_volume": 320,
+        "rank_absolute": 38
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/process-sensors",
+        "keyword": "viscosity measuring device",
+        "search_volume": 320,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measuring equipment",
+        "search_volume": 320,
+        "rank_absolute": 30
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/process-sensors",
+        "keyword": "viscosity measuring tool",
+        "search_volume": 320,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 4,
+        "url": "https://www.cambridgeviscosity.com/in-line-and-in-tank-process-viscometers",
+        "keyword": "viscosity meter",
+        "search_volume": 320,
+        "rank_absolute": 21
+      },
+      {
+        "cpc": 7.360000133514404,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "types of viscometer",
+        "search_volume": 170,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 7.360000133514404,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "types of viscometers",
+        "search_volume": 170,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 7.360000133514404,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "viscometer types",
+        "search_volume": 170,
+        "rank_absolute": 29
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.cambridgeviscosity.com/hubfs/Brochures/App%20Note%20-%20Lubrizol.pdf",
+        "keyword": "cpi lubrizol",
+        "search_volume": 140,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how do you measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 10.329999923706055,
+        "url": "https://www.cambridgeviscosity.com/in-line-and-in-tank-process-viscometers",
+        "keyword": "in-line refractometer",
+        "search_volume": 140,
+        "rank_absolute": 61
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.cambridgeviscosity.com/hubfs/Brochures/App%20Note%20-%20Lubrizol.pdf",
+        "keyword": "lubrizol cpi",
+        "search_volume": 140,
+        "rank_absolute": 42
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.cambridgeviscosity.com/sensor-spcl311",
+        "keyword": "cambridge 311",
+        "search_volume": 110,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 11,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "digital viscometer",
+        "search_volume": 110,
+        "rank_absolute": 80
+      },
+      {
+        "cpc": 11,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "digital viscometers",
+        "search_volume": 110,
+        "rank_absolute": 81
+      },
+      {
+        "cpc": 11,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "digital viscosity meter",
+        "search_volume": 110,
+        "rank_absolute": 77
+      },
+      {
+        "cpc": 4.170000076293945,
+        "url": "https://www.cambridgeviscosity.com/sensor-spcl372j",
+        "keyword": "inline viscosity meter",
+        "search_volume": 110,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.cambridgeviscosity.com/portable-viscometer-321",
+        "keyword": "portable viscometer",
+        "search_volume": 110,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.cambridgeviscosity.com/portable-viscometer-321",
+        "keyword": "viscometer portable",
+        "search_volume": 110,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 6.230000019073486,
+        "url": "https://www.cambridgeviscosity.com/sensor-spcl372j",
+        "keyword": "inline viscometer",
+        "search_volume": 90,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 3.8600001335144043,
+        "url": "https://www.cambridgeviscosity.com/coatings-viscometers",
+        "keyword": "paint viscosity tester",
+        "search_volume": 90,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to determine viscosity",
+        "search_volume": 70,
+        "rank_absolute": 69
+      },
+      {
+        "cpc": 11.25,
+        "url": "https://www.cambridgeviscosity.com/small_sample_viscometer",
+        "keyword": "lab viscometer",
+        "search_volume": 70,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 7.210000038146973,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "lab viscometers",
+        "search_volume": 70,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 7.210000038146973,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "laboratory viscometer",
+        "search_volume": 70,
+        "rank_absolute": 17
+      }
+    ],
+    "visco_keywords": [
+      {
+        "cpc": 7.630000114440918,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "viscometer",
+        "search_volume": 2900,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to check viscosity",
+        "search_volume": 880,
+        "rank_absolute": 14
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to measure the viscosity",
+        "search_volume": 880,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 2.9700000286102295,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to measure viscosity",
+        "search_volume": 880,
+        "rank_absolute": 10
+      },
+      {
+        "cpc": 5.179999828338623,
+        "url": "https://www.cambridgeviscosity.com/in-line-and-in-tank-process-viscometers",
+        "keyword": "capillary viscometer",
+        "search_volume": 590,
+        "rank_absolute": 80
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "measure viscosity",
+        "search_volume": 590,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "measurement for viscosity",
+        "search_volume": 590,
+        "rank_absolute": 67
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "measuring viscosity",
+        "search_volume": 590,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 5.179999828338623,
+        "url": "https://www.cambridgeviscosity.com/in-line-and-in-tank-process-viscometers",
+        "keyword": "viscometer capillary",
+        "search_volume": 590,
+        "rank_absolute": 62
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity how to measure",
+        "search_volume": 590,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity measure",
+        "search_volume": 590,
+        "rank_absolute": 56
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity measurement",
+        "search_volume": 590,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 5.539999961853027,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity measurements",
+        "search_volume": 590,
+        "rank_absolute": 52
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity test",
+        "search_volume": 480,
+        "rank_absolute": 45
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.cambridgeviscosity.com/temperature-controlled-viscometer",
+        "keyword": "viscosity tester",
+        "search_volume": 480,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 5.099999904632568,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "viscosity testing",
+        "search_volume": 480,
+        "rank_absolute": 59
+      },
+      {
+        "cpc": 2.009999990463257,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/diesel-viscosity",
+        "keyword": "diesel fuel viscosity",
+        "search_volume": 390,
+        "rank_absolute": 51
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to calculate viscosity",
+        "search_volume": 320,
+        "rank_absolute": 81
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measure instrument",
+        "search_volume": 320,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measurement device",
+        "search_volume": 320,
+        "rank_absolute": 35
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measurement equipment",
+        "search_volume": 320,
+        "rank_absolute": 30
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/process-sensors",
+        "keyword": "viscosity measurement instruments",
+        "search_volume": 320,
+        "rank_absolute": 46
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measurement tool",
+        "search_volume": 320,
+        "rank_absolute": 38
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/process-sensors",
+        "keyword": "viscosity measuring device",
+        "search_volume": 320,
+        "rank_absolute": 47
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "viscosity measuring equipment",
+        "search_volume": 320,
+        "rank_absolute": 30
+      },
+      {
+        "cpc": 2.4700000286102295,
+        "url": "https://www.cambridgeviscosity.com/process-sensors",
+        "keyword": "viscosity measuring tool",
+        "search_volume": 320,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 4,
+        "url": "https://www.cambridgeviscosity.com/in-line-and-in-tank-process-viscometers",
+        "keyword": "viscosity meter",
+        "search_volume": 320,
+        "rank_absolute": 21
+      },
+      {
+        "cpc": 7.360000133514404,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "types of viscometer",
+        "search_volume": 170,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 7.360000133514404,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "types of viscometers",
+        "search_volume": 170,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 7.360000133514404,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "viscometer types",
+        "search_volume": 170,
+        "rank_absolute": 29
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how do you measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 0.5699999928474426,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to measure viscosity of a liquid",
+        "search_volume": 140,
+        "rank_absolute": 66
+      },
+      {
+        "cpc": 11,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "digital viscometer",
+        "search_volume": 110,
+        "rank_absolute": 80
+      },
+      {
+        "cpc": 11,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "digital viscometers",
+        "search_volume": 110,
+        "rank_absolute": 81
+      },
+      {
+        "cpc": 11,
+        "url": "https://www.cambridgeviscosity.com/process-viscometers",
+        "keyword": "digital viscosity meter",
+        "search_volume": 110,
+        "rank_absolute": 77
+      },
+      {
+        "cpc": 4.170000076293945,
+        "url": "https://www.cambridgeviscosity.com/sensor-spcl372j",
+        "keyword": "inline viscosity meter",
+        "search_volume": 110,
+        "rank_absolute": 6
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.cambridgeviscosity.com/portable-viscometer-321",
+        "keyword": "portable viscometer",
+        "search_volume": 110,
+        "rank_absolute": 44
+      },
+      {
+        "cpc": 8.069999694824219,
+        "url": "https://www.cambridgeviscosity.com/portable-viscometer-321",
+        "keyword": "viscometer portable",
+        "search_volume": 110,
+        "rank_absolute": 22
+      },
+      {
+        "cpc": 6.230000019073486,
+        "url": "https://www.cambridgeviscosity.com/sensor-spcl372j",
+        "keyword": "inline viscometer",
+        "search_volume": 90,
+        "rank_absolute": 9
+      },
+      {
+        "cpc": 3.8600001335144043,
+        "url": "https://www.cambridgeviscosity.com/coatings-viscometers",
+        "keyword": "paint viscosity tester",
+        "search_volume": 90,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 0,
+        "url": "https://www.cambridgeviscosity.com/blog/topic/how-to-measure-viscosity",
+        "keyword": "how to determine viscosity",
+        "search_volume": 70,
+        "rank_absolute": 69
+      },
+      {
+        "cpc": 11.25,
+        "url": "https://www.cambridgeviscosity.com/small_sample_viscometer",
+        "keyword": "lab viscometer",
+        "search_volume": 70,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 7.210000038146973,
+        "url": "https://www.cambridgeviscosity.com/blog/how-to-choose-a-viscometer",
+        "keyword": "lab viscometers",
+        "search_volume": 70,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 7.210000038146973,
+        "url": "https://www.cambridgeviscosity.com/",
+        "keyword": "laboratory viscometer",
+        "search_volume": 70,
+        "rank_absolute": 17
+      }
+    ]
+  },
+  "anton-paar.com": {
+    "domain": "anton-paar.com",
+    "brand": "Anton Paar",
+    "metrics": {
+      "total_keywords": 5684,
+      "etv": 96965.034323534,
+      "pos_1": 356,
+      "pos_2_3": 543,
+      "pos_4_10": 1014,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [
+      {
+        "cpc": 19.979999542236328,
+        "url": "https://wiki.anton-paar.com/en/bet-theory/",
+        "keyword": "brunauer-emmett-teller",
+        "search_volume": 165000,
+        "rank_absolute": 11
+      },
+      {
+        "cpc": 6.190000057220459,
+        "url": "https://wiki.anton-paar.com/en/basics-of-rheology/magnetorheology/",
+        "keyword": "magneto-rheological",
+        "search_volume": 135000,
+        "rank_absolute": 3
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/basic-of-viscometry/",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/density-and-density-measurement/",
+        "keyword": "what is a density",
+        "search_volume": 40500,
+        "rank_absolute": 100
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/basic-of-viscometry/",
+        "keyword": "definition viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 28
+      },
+      {
+        "cpc": 0.14000000059604645,
+        "url": "https://wiki.anton-paar.com/en/heisenbergs-uncertainty-principle/",
+        "keyword": "heisenberg uncertainty principle",
+        "search_volume": 33100,
+        "rank_absolute": 38
+      },
+      {
+        "cpc": 0.14000000059604645,
+        "url": "https://wiki.anton-paar.com/en/heisenbergs-uncertainty-principle/",
+        "keyword": "heisenberg's uncertainty principle",
+        "search_volume": 33100,
+        "rank_absolute": 38
+      },
+      {
+        "cpc": 0.05000000074505806,
+        "url": "https://wiki.anton-paar.com/en/double-slit-experiment/",
+        "keyword": "double slits experiment",
+        "search_volume": 27100,
+        "rank_absolute": 55
+      },
+      {
+        "cpc": 1.2799999713897705,
+        "url": "https://wiki.anton-paar.com/us-en/sugar-inversion/",
+        "keyword": "inversion of sugar",
+        "search_volume": 27100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 1.2799999713897705,
+        "url": "https://wiki.anton-paar.com/en/sugar-inversion/",
+        "keyword": "invert sugar",
+        "search_volume": 27100,
+        "rank_absolute": 67
+      },
+      {
+        "cpc": 1.2799999713897705,
+        "url": "https://wiki.anton-paar.com/en/sugar-inversion/",
+        "keyword": "inverted sugar",
+        "search_volume": 27100,
+        "rank_absolute": 34
+      },
+      {
+        "cpc": 3.4800000190734863,
+        "url": "https://wiki.anton-paar.com/en/liposomes-and-their-applications/",
+        "keyword": "liposome",
+        "search_volume": 27100,
+        "rank_absolute": 31
+      },
+      {
+        "cpc": 3.4800000190734863,
+        "url": "https://wiki.anton-paar.com/en/liposomes-and-their-applications/",
+        "keyword": "liposomes",
+        "search_volume": 27100,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 0.9900000095367432,
+        "url": "https://www.anton-paar.com/us-en/saxs-small-angle-x-ray-scattering/",
+        "keyword": "saxs",
+        "search_volume": 27100,
+        "rank_absolute": 14
+      },
+      {
+        "cpc": 1.2799999713897705,
+        "url": "https://wiki.anton-paar.com/en/sugar-inversion/",
+        "keyword": "sugar inversion",
+        "search_volume": 27100,
+        "rank_absolute": 4
+      },
+      {
+        "cpc": 13.180000305175781,
+        "url": "https://wiki.anton-paar.com/en/the-principles-of-dynamic-light-scattering/",
+        "keyword": "dynamic light scattering",
+        "search_volume": 22200,
+        "rank_absolute": 31
+      },
+      {
+        "cpc": 0.8100000023841858,
+        "url": "https://wiki.anton-paar.com/en/density-and-density-measurement/digital-hydrometers/",
+        "keyword": "hydrometer instrument",
+        "search_volume": 22200,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 4.46999979019165,
+        "url": "https://wiki.anton-paar.com/hr-en/basics-of-raman-spectroscopy/",
+        "keyword": "raman",
+        "search_volume": 14800,
+        "rank_absolute": 65
+      },
+      {
+        "cpc": 7.46999979019165,
+        "url": "https://wiki.anton-paar.com/en/near-infrared-spectroscopy-nir/",
+        "keyword": "nir",
+        "search_volume": 12100,
+        "rank_absolute": 16
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/quantum-tunneling/",
+        "keyword": "quantum tunnel",
+        "search_volume": 12100,
+        "rank_absolute": 28
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/quantum-tunneling/",
+        "keyword": "quantum tunneling",
+        "search_volume": 12100,
+        "rank_absolute": 32
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/quantum-tunneling/",
+        "keyword": "quantum tunnels",
+        "search_volume": 12100,
+        "rank_absolute": 17
+      },
+      {
+        "cpc": 8.050000190734863,
+        "url": "https://wiki.anton-paar.com/en/basics-of-raman-spectroscopy/",
+        "keyword": "raman instrumentation",
+        "search_volume": 9900,
+        "rank_absolute": 34
+      },
+      {
+        "cpc": 8.050000190734863,
+        "url": "https://wiki.anton-paar.com/en/basics-of-raman-spectroscopy/",
+        "keyword": "raman line",
+        "search_volume": 9900,
+        "rank_absolute": 50
+      },
+      {
+        "cpc": 8.050000190734863,
+        "url": "https://wiki.anton-paar.com/en/basics-of-raman-spectroscopy/",
+        "keyword": "raman lines",
+        "search_volume": 9900,
+        "rank_absolute": 45
+      },
+      {
+        "cpc": 8.050000190734863,
+        "url": "https://wiki.anton-paar.com/en/basics-of-raman-spectroscopy/",
+        "keyword": "raman spectroscopy",
+        "search_volume": 9900,
+        "rank_absolute": 49
+      },
+      {
+        "cpc": 3.8899998664855957,
+        "url": "https://www.anton-paar.com/us-en/careers/open-positions/",
+        "keyword": "ses manager",
+        "search_volume": 9900,
+        "rank_absolute": 72
+      },
+      {
+        "cpc": 8.050000190734863,
+        "url": "https://wiki.anton-paar.com/en/basics-of-raman-spectroscopy/",
+        "keyword": "spectroscopy raman",
+        "search_volume": 9900,
+        "rank_absolute": 63
+      },
+      {
+        "cpc": 0.029999999329447746,
+        "url": "https://wiki.anton-paar.com/en/sugar-inversion/",
+        "keyword": "what is invert sugar",
+        "search_volume": 9900,
+        "rank_absolute": 53
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-crystallography/",
+        "keyword": "diffraction x ray crystallography",
+        "search_volume": 8100,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-diffraction-xrd/",
+        "keyword": "diffraction xrd",
+        "search_volume": 8100,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity for water",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity of h2o",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity of water",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity water",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscous water",
+        "search_volume": 8100,
+        "rank_absolute": 5
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "water viscosity",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-diffraction-xrd/",
+        "keyword": "x ray and x ray diffraction",
+        "search_volume": 8100,
+        "rank_absolute": 33
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-crystallography/",
+        "keyword": "x ray crystallography",
+        "search_volume": 8100,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-diffraction-xrd/",
+        "keyword": "x ray diffraction",
+        "search_volume": 8100,
+        "rank_absolute": 43
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-diffraction-xrd/",
+        "keyword": "x-ray and x-ray diffraction",
+        "search_volume": 8100,
+        "rank_absolute": 36
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-crystallography/",
+        "keyword": "x-ray crystallography",
+        "search_volume": 8100,
+        "rank_absolute": 23
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-diffraction-xrd/",
+        "keyword": "x-ray diffraction",
+        "search_volume": 8100,
+        "rank_absolute": 42
+      },
+      {
+        "cpc": 13.210000038146973,
+        "url": "https://wiki.anton-paar.com/en/x-ray-diffraction-xrd/",
+        "keyword": "xrd diffraction",
+        "search_volume": 8100,
+        "rank_absolute": 20
+      },
+      {
+        "cpc": 8.270000457763672,
+        "url": "https://wiki.anton-paar.com/en/x-ray-diffraction-xrd/",
+        "keyword": "xrd x ray diffraction",
+        "search_volume": 8100,
+        "rank_absolute": 18
+      },
+      {
+        "cpc": 2.2300000190734863,
+        "url": "https://wiki.anton-paar.com/en/different-types-of-nanomaterials/carbon-nanotubes/",
+        "keyword": "carbon nanotubes",
+        "search_volume": 6600,
+        "rank_absolute": 41
+      },
+      {
+        "cpc": 6.75,
+        "url": "https://www.anton-paar.com/corp-en/products/details/l-cor-8x00/",
+        "keyword": "coriolis flow sensor",
+        "search_volume": 6600,
+        "rank_absolute": 12
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/density-and-density-measurement/ethanol-density/",
+        "keyword": "density ethanol",
+        "search_volume": 6600,
+        "rank_absolute": 15
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/density-and-density-measurement/ethanol-density/",
+        "keyword": "density of ethanol",
+        "search_volume": 6600,
+        "rank_absolute": 7
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/density-and-density-measurement/ethanol-density/",
+        "keyword": "density of ethyl alcohol",
+        "search_volume": 6600,
+        "rank_absolute": 19
+      }
+    ],
+    "visco_keywords": [
+      {
+        "cpc": 6.190000057220459,
+        "url": "https://wiki.anton-paar.com/en/basics-of-rheology/magnetorheology/",
+        "keyword": "magneto-rheological",
+        "search_volume": 135000,
+        "rank_absolute": 3
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/basic-of-viscometry/",
+        "keyword": "viscosity",
+        "search_volume": 90500,
+        "rank_absolute": 27
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/basic-of-viscometry/",
+        "keyword": "definition viscosity",
+        "search_volume": 33100,
+        "rank_absolute": 28
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity for water",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity of h2o",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity of water",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscosity water",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "viscous water",
+        "search_volume": 8100,
+        "rank_absolute": 5
+      },
+      {
+        "cpc": 0,
+        "url": "https://wiki.anton-paar.com/en/water/",
+        "keyword": "water viscosity",
+        "search_volume": 8100,
+        "rank_absolute": 2
+      }
+    ]
+  },
+  "unchainedlabs.com": {
+    "domain": "unchainedlabs.com",
+    "brand": "Unchained Labs",
+    "metrics": {
+      "total_keywords": 325,
+      "etv": 4217,
+      "pos_1": 25,
+      "pos_2_3": 0,
+      "pos_4_10": 0,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [],
+    "visco_keywords": [],
+    "note": "API 额度不足，仅有域名级指标"
+  },
+  "promix-solutions.com": {
+    "domain": "promix-solutions.com",
+    "brand": "Promix",
+    "metrics": {
+      "total_keywords": 24,
+      "etv": 659,
+      "pos_1": 2,
+      "pos_2_3": 0,
+      "pos_4_10": 0,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [],
+    "visco_keywords": [],
+    "note": "API 额度不足，仅有域名级指标"
+  },
+  "marimex.de": {
+    "domain": "marimex.de",
+    "brand": "Marimex",
+    "metrics": {
+      "total_keywords": 3,
+      "etv": 10,
+      "pos_1": 0,
+      "pos_2_3": 0,
+      "pos_4_10": 0,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [],
+    "visco_keywords": [],
+    "note": "API 额度不足，仅有域名级指标"
+  },
+  "westech-ind.com": {
+    "domain": "westech-ind.com",
+    "brand": "Westech",
+    "metrics": {
+      "total_keywords": 314,
+      "etv": 1306,
+      "pos_1": 3,
+      "pos_2_3": 0,
+      "pos_4_10": 0,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [],
+    "visco_keywords": [],
+    "note": "API 额度不足，仅有域名级指标"
+  },
+  "intellistone-sci.com": {
+    "domain": "intellistone-sci.com",
+    "brand": "IntelliStone",
+    "metrics": {
+      "total_keywords": 12,
+      "etv": 2,
+      "pos_1": 0,
+      "pos_2_3": 0,
+      "pos_4_10": 0,
+      "is_new": 0,
+      "is_up": 0,
+      "is_down": 0
+    },
+    "top_keywords": [],
+    "visco_keywords": [],
+    "note": "API 额度不足，仅有域名级指标"
+  }
+}
